@@ -576,3 +576,32 @@ body:has(.nw) .site-footer { margin-top: 0; }
 .nw-facts li { background: #fff; }
 .nw-facts b { color: #e1540c; }
 .nw-facts span { color: #2a1d16; }
+
+/* ปฏิทินการเมือง (news page) */
+.nw-cal { background: #fff; color: #1a1a1a; padding: clamp(20px, 3vw, 36px) clamp(16px, 6vw, 110px); }
+.nw-cal h2 { font: 800 clamp(24px, 3vw, 40px)/1.2 var(--font-display); text-align: center; color: #e1540c; margin: 0 0 clamp(14px, 2vw, 22px); }
+.nw-cal h2 small { display: block; font: 600 clamp(14px, 1.4vw, 18px)/1.4 var(--font-body); color: #7a6a60; margin-top: 4px; }
+.nw-cal .evs { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; max-width: 1200px; margin-inline: auto; }
+.nw-cal .ev { display: flex; gap: 16px; align-items: center; border: 2px solid #f0e6df; border-radius: 14px; padding: 14px; color: inherit; text-decoration: none; background: #fffaf6; transition: border-color .2s; }
+.nw-cal a.ev:hover { border-color: var(--o); }
+.nw-cal .d { flex: none; width: 92px; height: 92px; border-radius: 12px; background: var(--o); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.nw-cal .d b { font: 800 30px/1 var(--font-display); }
+.nw-cal .d small { font: 600 13px/1.3 var(--font-label); margin-top: 4px; }
+.nw-cal .t { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.nw-cal .t em { font: 700 12px/1 var(--font-label); font-style: normal; color: #e1540c; letter-spacing: .04em; }
+.nw-cal .t strong { font: 700 clamp(16px, 1.5vw, 19px)/1.35 var(--font-display); }
+.nw-cal .t .pl { font-size: 14px; color: #7a6a60; }
+.nw-arc-link { text-align: center; margin: 22px 0 0; }
+.nw-arc-link a { display: inline-block; background: #fff; color: #e1540c; font: 700 17px/1 var(--font-display); padding: 14px 26px; border-radius: 999px; text-decoration: none; }
+.nw-arc-link a:hover { background: #111; color: #fff; }
+/* archive */
+.arc-bar { background: #111; color: #fff; text-align: center; padding: 12px 16px; font: 600 15px/1.5 var(--font-body); padding-top: calc(var(--header-h, 76px) + 12px); }
+.arc-bar a { color: var(--orange-hot); margin-left: 14px; }
+.arc-bar + .nw { padding-top: 0; }
+.arc-list { display: grid; gap: 12px; max-width: 900px; }
+.arc { display: grid; grid-template-columns: 150px 1fr auto; gap: 16px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: 12px; padding: 16px 18px; color: var(--fg); text-decoration: none; }
+.arc:hover { border-color: var(--orange-hot); }
+.arc time { font: 700 15px/1.3 var(--font-label); color: var(--orange-hot); }
+.arc b { font: 700 18px/1.4 var(--font-display); }
+.arc span { color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) { .arc { grid-template-columns: 1fr; gap: 6px; } }
