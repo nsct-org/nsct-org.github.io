@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&family=Kanit:wght@200;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=cbee5d2b">
+<link rel="stylesheet" href="style.css?v=f70c027a">
 <script src="site.js?v=a0ddd87e" defer></script>
 </head>
 <body>
@@ -45,7 +45,7 @@
 <main id="main">
 <div class="arc-bar">ข่าวย้อนหลัง · 28 พ.ย. 2569 <a href="news">ดูข่าววันนี้ →</a> <a href="news-archive">ข่าวย้อนหลังทั้งหมด</a></div>
 <!-- ข่าวประจำวัน (ตามดีไซน์ Home.pdf): แก้ข้อความ ลิงก์ และภาพในแต่ละกล่องได้ตรงๆ แล้วรัน py build_site.py --deploy
-     nw-lead = หัวข่าวหลัก · nw-points = ปมที่จับตา · nw-logos = โลโก้พรรค 5 พรรค · nw-cards = ข่าวสั้น 3 ข่าว
+     nw-lead = หัวข่าวหลัก · nw-points = ปมที่จับตา · nw-logos = โลโก้พรรค ฝ่ายค้าน 5 + รัฐบาล 16 (แยกแถว) · nw-cards = ข่าวสั้น 3 ข่าว
      ภาพข่าวเป็นภาพปกของบทความต้นทาง (og:image) ใช้เป็นตัวอย่างลิงก์ พร้อมชื่อสำนักข่าว — เช็กทุกภาพว่าไม่มีพระบรมฉายาลักษณ์ -->
 <div class="nw">
 <section class="nw-top">
@@ -85,13 +85,33 @@
 </section>
 
 <section class="nw-logos" aria-labelledby="nw-logos-h">
-  <h2 id="nw-logos-h">พรรคที่ร่วมยื่นอภิปรายไม่ไว้วางใจ</h2>
+  <h2 id="nw-logos-h">พรรคการเมืองในการอภิปรายไม่ไว้วางใจ</h2>
+  <h3 class="side">ฝ่ายค้าน · ผู้ยื่นอภิปราย <small>5 พรรค</small></h3>
   <div class="row">
   <a href="parties#h-opp"><img src="assets/parties/peoples.png" alt="พรรคประชาชน" loading="lazy"></a>
   <a href="parties#h-opp"><img src="assets/parties/democrat.png" alt="พรรคประชาธิปัตย์" loading="lazy"></a>
   <a href="parties#h-opp"><img src="assets/parties/thairuampalang.png" alt="พรรคไทรวมพลัง" loading="lazy"></a>
   <a href="parties#h-opp"><img src="assets/parties/seriruamthai.png" alt="พรรคเสรีรวมไทย" loading="lazy"></a>
   <a href="parties#h-opp"><img src="assets/parties/thaipakdee.png" alt="พรรคไทยภักดี" loading="lazy"></a>
+  </div>
+  <h3 class="side gov">รัฐบาล · ผู้ถูกอภิปราย <small>16 พรรค</small></h3>
+  <div class="row gov">
+  <a href="parties#h-gov"><img src="assets/parties/bhumjaithai.png" alt="พรรคภูมิใจไทย" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/pheuthai.png" alt="พรรคเพื่อไทย" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/prachachat.png" alt="พรรคประชาชาติ" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/pprp.png" alt="พรรคพลังประชารัฐ" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/economic.png" alt="พรรคเศรษฐกิจ" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/thaisangthai.png" alt="พรรคไทยสร้างไทย" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/utn.png" alt="พรรครวมไทยสร้างชาติ" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/pheuchartthai.png" alt="พรรคเพื่อชาติไทย" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/newalternative.png" alt="พรรคทางเลือกใหม่" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/newdemocracy.png" alt="พรรคประชาธิปไตยใหม่" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/mitimai.png" alt="พรรคมิติใหม่" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/thaisapthawee.png" alt="พรรคไทยทรัพย์ทวี" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/ruamjaithai.png" alt="พรรครวมใจไทย" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/ruampalangprachachon.png" alt="พรรครวมพลังประชาชน" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/newparty.png" alt="พรรคใหม่" loading="lazy"></a>
+  <a href="parties#h-gov"><img src="assets/parties/newopportunity.png" alt="พรรคโอกาสใหม่" loading="lazy"></a>
   </div>
 </section>
 
