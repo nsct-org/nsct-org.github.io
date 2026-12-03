@@ -17,7 +17,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-14T17:11:02Z",
-  "views": 463,
+  "views": 468,
   "sec": 48
  },
  {
@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 138,
+  "views": 139,
   "sec": 64
  },
  {
@@ -67,7 +67,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:49:57Z",
-  "views": 38,
+  "views": 41,
   "sec": 64
  },
  {
@@ -77,7 +77,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:51:56Z",
-  "views": 16,
+  "views": 17,
   "sec": 77
  },
  {
@@ -87,7 +87,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:53:48Z",
-  "views": 14,
+  "views": 15,
   "sec": 79
  },
  {
@@ -97,7 +97,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:55:58Z",
-  "views": 31,
+  "views": 32,
   "sec": 61
  },
  {
@@ -107,7 +107,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:56:34Z",
-  "views": 15,
+  "views": 16,
   "sec": 65
  },
  {
@@ -117,7 +117,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:57:04Z",
-  "views": 8,
+  "views": 9,
   "sec": 69
  },
  {
@@ -127,7 +127,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:57:36Z",
-  "views": 17,
+  "views": 18,
   "sec": 63
  },
  {
@@ -137,7 +137,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-15T16:58:10Z",
-  "views": 20,
+  "views": 21,
   "sec": 65
  },
  {
@@ -177,7 +177,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-17T12:15:32Z",
-  "views": 1408,
+  "views": 1409,
   "sec": 62
  },
  {
@@ -227,7 +227,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-19T10:00:37Z",
-  "views": 422,
+  "views": 425,
   "sec": 776
  },
  {
@@ -247,7 +247,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-19T13:00:31Z",
-  "views": 628,
+  "views": 630,
   "sec": 95
  },
  {
@@ -257,7 +257,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-19T13:45:17Z",
-  "views": 466,
+  "views": 473,
   "sec": 527
  },
  {
@@ -277,7 +277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T07:00:32Z",
-  "views": 1107,
+  "views": 1108,
   "sec": 81
  },
  {
@@ -287,7 +287,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T09:15:36Z",
-  "views": 1076,
+  "views": 1077,
   "sec": 80
  },
  {
@@ -297,7 +297,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T11:30:32Z",
-  "views": 899,
+  "views": 900,
   "sec": 117
  },
  {
@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 29,
+  "views": 30,
   "sec": 196
  },
  {
@@ -517,7 +517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-28T07:00:24Z",
-  "views": 976,
+  "views": 996,
   "sec": 1319
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 251,
+  "views": 253,
   "sec": 1320
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 220,
+  "views": 222,
   "sec": 816
  },
  {
@@ -907,7 +907,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-07T10:00:33Z",
-  "views": 998,
+  "views": 1003,
   "sec": 83
  },
  {
@@ -1017,7 +1017,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-13T07:00:35Z",
-  "views": 114,
+  "views": 116,
   "sec": 90
  },
  {
@@ -1027,7 +1027,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-15T03:00:06Z",
-  "views": 34,
+  "views": 36,
   "sec": 1613
  },
  {
@@ -1067,7 +1067,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-17T07:00:24Z",
-  "views": 214,
+  "views": 215,
   "sec": 112
  },
  {
@@ -1107,7 +1107,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-20T04:30:08Z",
-  "views": 11,
+  "views": 12,
   "sec": 528
  },
  {
@@ -1229,5 +1229,15 @@ window.NSCT_VIDEOS = [
   "published": "2026-11-27T10:00:04Z",
   "views": 135,
   "sec": 84
+ },
+ {
+  "id": "yKwgaitHG2U",
+  "cat": "poll",
+  "title": "โพลแสดงความเห็น #saveไอซ์รักชนก และสิ่งที่ตามมา | คดีไอซ",
+  "full": false,
+  "short": true,
+  "published": "2026-12-03T07:00:37Z",
+  "views": 135,
+  "sec": 64
  }
 ];
