@@ -257,7 +257,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-19T13:45:17Z",
-  "views": 536,
+  "views": 538,
   "sec": 527
  },
  {
@@ -297,7 +297,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T11:30:32Z",
-  "views": 901,
+  "views": 902,
   "sec": 117
  },
  {
@@ -517,7 +517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-28T07:00:24Z",
-  "views": 1062,
+  "views": 1063,
   "sec": 1319
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 273,
+  "views": 274,
   "sec": 1320
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 240,
+  "views": 252,
   "sec": 816
  },
  {
@@ -937,7 +937,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-09T07:00:11Z",
-  "views": 1067,
+  "views": 1068,
   "sec": 144
  },
  {
@@ -1157,7 +1157,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-24T07:00:00Z",
-  "views": 627,
+  "views": 628,
   "sec": 148
  },
  {
@@ -1239,5 +1239,15 @@ window.NSCT_VIDEOS = [
   "published": "2026-12-03T07:00:37Z",
   "views": 362,
   "sec": 64
+ },
+ {
+  "id": "j_ABL0bFvdI",
+  "cat": "noconf",
+  "title": "อภิปรายไม่ไว้วางใจ 18 รัฐมนตรี",
+  "full": false,
+  "short": true,
+  "published": "2026-12-08T07:00:05Z",
+  "views": 409,
+  "sec": 75
  }
 ];
