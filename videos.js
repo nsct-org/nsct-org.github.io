@@ -307,7 +307,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T13:15:39Z",
-  "views": 1215,
+  "views": 1216,
   "sec": 93
  },
  {
@@ -347,7 +347,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-21T13:15:24Z",
-  "views": 1119,
+  "views": 1127,
   "sec": 115
  },
  {
@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 96,
+  "views": 97,
   "sec": 196
  },
  {
@@ -507,7 +507,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-26T08:45:18Z",
-  "views": 279,
+  "views": 280,
   "sec": 176
  },
  {
@@ -517,7 +517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-28T07:00:24Z",
-  "views": 1068,
+  "views": 1070,
   "sec": 1319
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 282,
+  "views": 283,
   "sec": 1320
  },
  {
@@ -917,7 +917,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-08T07:00:04Z",
-  "views": 1307,
+  "views": 1310,
   "sec": 91
  },
  {
@@ -1231,6 +1231,56 @@ window.NSCT_VIDEOS = [
   "sec": 84
  },
  {
+  "id": "W-NmR0ekGc8",
+  "cat": "ice",
+  "title": "คดีไอซ์ รักชนก ตั้งแต่วันแรกถึงวันนี้",
+  "full": true,
+  "short": false,
+  "published": "2026-11-30T07:00:09Z",
+  "views": 73,
+  "sec": 659
+ },
+ {
+  "id": "l8NTYrmfdEQ",
+  "cat": "ice",
+  "title": "จาก Clubhouse ถึงคดี 112",
+  "full": false,
+  "short": true,
+  "published": "2026-12-01T07:00:34Z",
+  "views": 487,
+  "sec": 120
+ },
+ {
+  "id": "dmAlVY8g5qk",
+  "cat": "ice",
+  "title": "ข้อหา 112 และการเข้าสภาครั้งแรก",
+  "full": false,
+  "short": true,
+  "published": "2026-12-01T10:00:21Z",
+  "views": 182,
+  "sec": 93
+ },
+ {
+  "id": "TJfsWMFAxs0",
+  "cat": "ice",
+  "title": "ศาลชั้นต้นจำคุก 6 ปี แต่ยังเป็น สส.",
+  "full": false,
+  "short": true,
+  "published": "2026-12-02T07:00:07Z",
+  "views": 1347,
+  "sec": 116
+ },
+ {
+  "id": "ideADCFZG2s",
+  "cat": "ice",
+  "title": "ศาลอุทธรณ์แก้ จาก 6 ปี เหลือ 3 ปี",
+  "full": false,
+  "short": true,
+  "published": "2026-12-02T10:00:35Z",
+  "views": 1216,
+  "sec": 112
+ },
+ {
   "id": "yKwgaitHG2U",
   "cat": "poll",
   "title": "โพลแสดงความเห็น #saveไอซ์รักชนก และสิ่งที่ตามมา | คดีไอซ",
@@ -1241,8 +1291,108 @@ window.NSCT_VIDEOS = [
   "sec": 64
  },
  {
+  "id": "vTQ8cv29k64",
+  "cat": "ice",
+  "title": "ทำไม ศนท. ขอเป็นกำลังใจให้ไอซ์",
+  "full": false,
+  "short": true,
+  "published": "2026-12-03T10:00:33Z",
+  "views": 218,
+  "sec": 63
+ },
+ {
+  "id": "yqGSUp7dMag",
+  "cat": "music",
+  "title": "พลังแห่งนักเรียนนิสิตนักศึกษา [Official MV]",
+  "full": false,
+  "short": false,
+  "published": "2026-12-04T07:00:03Z",
+  "views": 27,
+  "sec": 202
+ },
+ {
+  "id": "Csy-e8y8xks",
+  "cat": "bjtdeep",
+  "title": "คลิปเจาะลึกพรรคภูมิใจไทย",
+  "full": true,
+  "short": false,
+  "published": "2026-12-05T03:00:12Z",
+  "views": 15,
+  "sec": 925
+ },
+ {
+  "id": "KjSFAUH3lrw",
+  "cat": "bjtdeep",
+  "title": "กำเนิดจากการย้ายข้าง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-05T07:00:19Z",
+  "views": 223,
+  "sec": 168
+ },
+ {
+  "id": "nNk_m1se_68",
+  "cat": "bjtdeep",
+  "title": "พรรคของสองตระกูล",
+  "full": false,
+  "short": true,
+  "published": "2026-12-05T10:00:00Z",
+  "views": 3,
+  "sec": 68
+ },
+ {
+  "id": "ahYw2AH_2F4",
+  "cat": "bjtdeep",
+  "title": "ปลดล็อกกัญชา",
+  "full": false,
+  "short": true,
+  "published": "2026-12-06T03:00:03Z",
+  "views": 1,
+  "sec": 103
+ },
+ {
+  "id": "-zIsSlOty8A",
+  "cat": "bjtdeep",
+  "title": "งูเห่าจากอนาคตใหม่",
+  "full": false,
+  "short": true,
+  "published": "2026-12-06T06:00:17Z",
+  "views": 4,
+  "sec": 93
+ },
+ {
+  "id": "qL1lB4yAbVg",
+  "cat": "bjtdeep",
+  "title": "จับมือกับทุกขั้ว",
+  "full": false,
+  "short": true,
+  "published": "2026-12-06T09:00:04Z",
+  "views": 4,
+  "sec": 88
+ },
+ {
+  "id": "6Lg9hcCgOno",
+  "cat": "bjtdeep",
+  "title": "ส.ว. สีน้ำเงิน ถึงนายกฯ อนุทิน",
+  "full": false,
+  "short": true,
+  "published": "2026-12-07T07:00:13Z",
+  "views": 7,
+  "sec": 86
+ },
+ {
+  "id": "KcelfjZaKEc",
+  "cat": "bjtdeep",
+  "title": "จากฝ่ายค้านสู่พรรคอันดับ 1",
+  "full": false,
+  "short": true,
+  "published": "2026-12-07T10:00:32Z",
+  "views": 1333,
+  "sec": 171
+ },
+ {
   "id": "j_ABL0bFvdI",
-  "cat": "noconf",
+  "cat": "bjtdeep",
   "title": "อภิปรายไม่ไว้วางใจ 18 รัฐมนตรี",
   "full": false,
   "short": true,
@@ -1252,12 +1402,62 @@ window.NSCT_VIDEOS = [
  },
  {
   "id": "l0fhKB_bMRs",
-  "cat": "noconf",
+  "cat": "debate",
   "title": "สรุปอภิปรายไม่ไว้วางใจ วันที่ 1 (7 ธ.ค. 69) ครบทุกคน",
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 133,
+  "views": 136,
   "sec": 887
+ },
+ {
+  "id": "ozYGQhJxLeY",
+  "cat": "debate",
+  "title": "ณัฐพงษ์ กับการประท้วงกว่าร้อยครั้ง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-09T10:00:20Z",
+  "views": 1396,
+  "sec": 127
+ },
+ {
+  "id": "jh0tImBOBO0",
+  "cat": "debate",
+  "title": "ช่วงเช้า เสรีพิศุทธ์ ถึง ชวน",
+  "full": false,
+  "short": true,
+  "published": "2026-12-10T07:00:31Z",
+  "views": 1270,
+  "sec": 167
+ },
+ {
+  "id": "DqDWDAUFSQA",
+  "cat": "debate",
+  "title": "ฮั้วสมาชิกวุฒิสภา 6 ขั้นตอน",
+  "full": false,
+  "short": true,
+  "published": "2026-12-10T10:00:19Z",
+  "views": 1415,
+  "sec": 133
+ },
+ {
+  "id": "emcw2DOmLd8",
+  "cat": "debate",
+  "title": "ประท้วง และรัฐบาลชี้แจง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-11T07:00:18Z",
+  "views": 1099,
+  "sec": 147
+ },
+ {
+  "id": "rBu-6QZ62QE",
+  "cat": "debate",
+  "title": "นายกฯ อนุทิน ชี้แจง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-11T10:00:30Z",
+  "views": 1173,
+  "sec": 153
  }
 ];
