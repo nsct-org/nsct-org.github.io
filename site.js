@@ -186,6 +186,11 @@
     const wideOrder = v => v.full ? 0 : v.cat === "intro" ? 1 : 2;
     row("คลิปเต็ม", all.filter(v => !v.short).sort((a, b) => wideOrder(a) - wideOrder(b)), { wide: true });
     const byDate = list => list.slice().sort((a, b) => a.published.localeCompare(b.published));
+    row("อภิปรายไม่ไว้วางใจ · ธ.ค. 2569", byDate(all.filter(v => v.cat === "debate" && v.short)));
+    row("คลิปที่ถูกรัฐสั่งปิด", byDate(all.filter(v => v.cat === "blocked" && v.short)));
+    row("เจาะลึกพรรคภูมิใจไทย", byDate(all.filter(v => v.cat === "bjtdeep" && v.short)));
+    row("คดีไอซ์ รักชนก", byDate(all.filter(v => v.cat === "ice" && v.short)));
+    row("พรรคการเมืองที่ถูกยุบ", byDate(all.filter(v => v.cat === "dissolved" && v.short)));
     row("ม็อบเจน Z · 20 พ.ย. 2569", byDate(all.filter(v => v.cat === "genz" && v.short)));
     row("มาตรา 112", byDate(all.filter(v => v.cat === "law112" && v.short)));
     row("การชุมนุมใหญ่ 7 ครั้ง", byPart(all.filter(v => v.cat === "rally" && v.short)), { note: "มีภาพเหตุการณ์จริงที่แสดงความรุนแรง" });

@@ -24,7 +24,10 @@ OUT = os.path.join(ROOT, "videos.js")
 def category(title):
     if title.startswith("#"):
         return "poll"  # hashtag-titled Shorts are opinion polls
-    for key, cat in (("14 ตุลา 2516 Remade", "oct14r"), ("เจาะลึกพรรคประชาชน", "ppdeep"), ("เจาะลึกพรรคเพื่อไทย", "ptdeep"),
+    # newer series first: their Short titles also contain older keys (e.g. "อภิปรายไม่ไว้วางใจ | เจาะลึกพรรคภูมิใจไทย")
+    for key, cat in (("เจาะลึกพรรคภูมิใจไทย", "bjtdeep"), ("คดีไอซ์", "ice"), ("สรุปอภิปราย", "debate"),
+                     ("ผลโหวตไม่ไว้วางใจ", "debate"), ("คลิปที่ถูกรัฐสั่งปิด", "blocked"), ("Official MV", "music"),
+                     ("14 ตุลา 2516 Remade", "oct14r"), ("เจาะลึกพรรคประชาชน", "ppdeep"), ("เจาะลึกพรรคเพื่อไทย", "ptdeep"),
                      ("นายกรัฐมนตรีไทยทุกคน", "pm"), ("การชุมนุมใหญ่", "rally"),
                      ("ม็อบเจน Z", "genz"), ("มาตรา 112", "law112"), ("ถูกยุบ", "dissolved"),
                      ("อภิปรายไม่ไว้วางใจ", "noconf"), ("14 ตุลา", "oct14"), ("6 ตุลา", "oct6"), ("การเดินทาง", "journey"),
@@ -37,7 +40,7 @@ def category(title):
 
 # documentary series: long uploads are the full films
 SERIES = {"constitution", "coup", "rebel", "parties", "oct14r", "ppdeep", "ptdeep", "noconf", "pm", "rally",
-          "genz", "law112", "dissolved"}
+          "genz", "law112", "dissolved", "bjtdeep", "ice", "debate", "blocked"}
 
 # Short horizontal videos that are not Shorts (the API has no orientation field)
 HORIZONTAL = {"Ac-6oH6XU9M"}  # แนะนำช่อง, landscape version
