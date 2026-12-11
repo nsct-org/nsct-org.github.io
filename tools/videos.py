@@ -22,8 +22,8 @@ OUT = os.path.join(ROOT, "videos.js")
 
 
 def category(title):
-    if title.startswith("#"):
-        return "poll"  # hashtag-titled Shorts are opinion polls
+    if title.startswith("#") and "|" not in title:
+        return "poll"  # hashtag-titled Shorts are opinion polls (a "| series Part n" title is a series Short)
     # newer series first: their Short titles also contain older keys (e.g. "อภิปรายไม่ไว้วางใจ | เจาะลึกพรรคภูมิใจไทย")
     for key, cat in (("เจาะลึกพรรคภูมิใจไทย", "bjtdeep"), ("คดีไอซ์", "ice"), ("สรุปอภิปราย", "debate"),
                      ("ผลโหวตไม่ไว้วางใจ", "debate"), ("คลิปที่ถูกรัฐสั่งปิด", "blocked"), ("Official MV", "music"),
