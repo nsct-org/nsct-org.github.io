@@ -1237,7 +1237,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-30T07:00:09Z",
-  "views": 73,
+  "views": 74,
   "sec": 659
  },
  {
@@ -1282,8 +1282,8 @@ window.NSCT_VIDEOS = [
  },
  {
   "id": "yKwgaitHG2U",
-  "cat": "poll",
-  "title": "โพลแสดงความเห็น #saveไอซ์รักชนก และสิ่งที่ตามมา | คดีไอซ",
+  "cat": "ice",
+  "title": "#saveไอซ์รักชนก และสิ่งที่ตามมา",
   "full": false,
   "short": true,
   "published": "2026-12-03T07:00:37Z",
@@ -1417,7 +1417,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-09T10:00:20Z",
-  "views": 1396,
+  "views": 1400,
   "sec": 127
  },
  {
@@ -1437,7 +1437,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-10T10:00:19Z",
-  "views": 1415,
+  "views": 1417,
   "sec": 133
  },
  {
@@ -1447,7 +1447,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T07:00:18Z",
-  "views": 1099,
+  "views": 1105,
   "sec": 147
  },
  {
@@ -1457,7 +1457,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T10:00:30Z",
-  "views": 1173,
+  "views": 1245,
   "sec": 153
  }
 ];
