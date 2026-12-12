@@ -127,7 +127,7 @@
         const full = evs.filter(([e]) => !e.short), sh = evs.length - full.length;
         cell.append(Object.assign(document.createElement("span"), { className: "cal-count", textContent: `${evs.length} คลิป` }));
         [...full, ...evs.filter(([e]) => e.short)].slice(0, 2).forEach(([e]) => {
-          cell.append(Object.assign(document.createElement("span"), { className: `cal-chip k-${e.kind} p-one`, textContent: e.title }));
+          cell.append(Object.assign(document.createElement("span"), { className: `cal-chip k-${e.kind} p-one${e.scheduled ? " sched" : ""}`, textContent: e.title }));
         });
         if (sh && full.length === 0 && evs.length > 2) cell.lastChild.title = `+${evs.length - 2}`;
       } else {
@@ -180,12 +180,14 @@
     h.textContent = thai(k) + (mode === "clips" ? ` · ${evs.length} คลิป` : "");
     detail.append(h);
     evs.forEach(([ev]) => {
-      const row = document.createElement(mode === "clips" ? "a" : "div");
-      row.className = `cal-ev k-${ev.kind}`;
+      const row = document.createElement(mode === "clips" && !ev.scheduled ? "a" : "div");
+      row.className = `cal-ev k-${ev.kind}${ev.scheduled ? " sched" : ""}`;
       row.innerHTML = `<span class="cal-ev-kind"></span><b></b><small></small>`;
-      row.querySelector(".cal-ev-kind").textContent = KIND[ev.kind] || "";
+      row.querySelector(".cal-ev-kind").textContent = (KIND[ev.kind] || "") + (ev.scheduled ? " · ตั้งเวลาไว้" : "");
       row.querySelector("b").textContent = ev.title;
-      if (mode === "clips") {
+      if (mode === "clips" && ev.scheduled) {
+        row.querySelector("small").textContent = `จะลง ${ev.time} น.`;
+      } else if (mode === "clips") {
         row.href = ev.short ? `https://www.youtube.com/shorts/${ev.id}` : `https://www.youtube.com/watch?v=${ev.id}`;
         row.target = "_blank";
         row.rel = "noopener";
@@ -204,11 +206,12 @@
   function side() {
     up.replaceChildren();
     if (mode === "clips") {
-      upTitle.textContent = "คลิปล่าสุด";
       const all = [];
       Object.entries(clips).forEach(([k, list]) => list.forEach(([e]) => all.push([k, e])));
-      all.sort((a, b) => (b[0] + b[1].time).localeCompare(a[0] + a[1].time));
-      all.slice(0, 6).forEach(([k, e]) => up.append(upItem(k, `${thai(k)} · ${e.time} น.`, e.title, KIND[e.kind], e.kind)));
+      const soon = all.filter(([, e]) => e.scheduled).sort((a, b) => (a[0] + a[1].time).localeCompare(b[0] + b[1].time));
+      upTitle.textContent = soon.length ? "คลิปที่จะลง" : "คลิปล่าสุด";
+      const list = soon.length ? soon : all.sort((a, b) => (b[0] + b[1].time).localeCompare(a[0] + a[1].time));
+      list.slice(0, 6).forEach(([k, e]) => up.append(upItem(k, `${thai(k)} · ${e.time} น.`, e.title, KIND[e.kind] + (e.scheduled ? " · ตั้งเวลาไว้" : ""), e.kind)));
     } else {
       upTitle.textContent = "เร็ว ๆ นี้";
       EVENTS.filter(e => (e.end || e.start) >= todayIso).sort((a, b) => a.start.localeCompare(b.start)).slice(0, 6)
@@ -285,13 +288,19 @@
     if (!d || !Array.isArray(d.events)) return;
     EVENTS = d.events;
     buildWork();
-    if (mode !== "work") return;
+    const known = new Set(Object.values(clips).flat().map(([e]) => e.id));
+    (d.scheduled || []).forEach(v => {
+      if (known.has(v.id)) return;
+      const k = bkk(v.publish_at);
+      (clips[k] = clips[k] || []).push([{ title: v.title, kind: v.short ? "short" : "full", time: bkkTime(v.publish_at), id: v.id, short: v.short, scheduled: true }, "one"]);
+      clips[k].sort((a, b) => a[0].time.localeCompare(b[0].time));
+    });
     const old = stack.querySelector(".cal-page.top");
     if (busy || !old) return;
     const fresh = page(cur);
     fresh.classList.add("top");
     old.replaceWith(fresh);
     side();
-    if (picked && work[picked]) show(picked); else detail.hidden = true;
+    if (picked && DATA[mode][picked]) show(picked); else detail.hidden = true;
   }).catch(() => { /* Studio unreachable: the built-in list stays */ });
 })();
