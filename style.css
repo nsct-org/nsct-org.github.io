@@ -68,14 +68,14 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 700; text-wrap: bala
 .brand b { font: 700 22px/1 var(--font-display); }
 .brand span { display: block; font: 500 11px/1.2 var(--font-label); color: var(--muted); letter-spacing: .08em; }
 .nav { display: flex; gap: 4px; align-items: center; }
-.nav a { color: var(--fg); text-decoration: none; font-weight: 500; padding: 8px 14px; border-radius: 999px; transition: background .2s, color .2s; }
+.nav a { color: var(--fg); text-decoration: none; font-weight: 500; white-space: nowrap; padding: 8px 14px; border-radius: 999px; transition: background .2s, color .2s; }
 .nav a:hover { background: var(--panel); }
 .nav a[aria-current="page"] { color: var(--orange-hot); }
 .nav a.cta { background: var(--orange); color: #fff; margin-left: 6px; }
 .nav a.cta:hover { background: var(--orange-hot); }
 .menu-btn { display: none; background: none; border: 1px solid var(--line); color: var(--fg); border-radius: 10px; width: 44px; height: 44px; cursor: pointer; }
 .menu-btn span { display: block; width: 18px; height: 2px; background: currentColor; margin: 4px auto; transition: transform .3s; }
-@media (max-width: 860px) {
+@media (max-width: 1080px) {
   .menu-btn { display: block; }
   .nav {
     position: fixed; inset: 72px 0 auto 0; flex-direction: column; align-items: stretch; gap: 0;
