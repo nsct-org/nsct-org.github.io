@@ -114,7 +114,7 @@
       const col = (lead + d - 1) % 7;
       const cell = document.createElement(evs.length ? "button" : "div");
       cell.className = "cal-cell" + (k === todayIso ? " today" : "") + (k === picked ? " picked" : "") +
-        (evs.length ? " has" : "") + (k < OPEN_DAY ? " before" : "") + (col === 0 || col === 6 ? " we" : "");
+        (evs.length ? " has" : "") + (k < OPEN_DAY ? " before" : "") + (k < todayIso ? " past" : "") + (col === 0 || col === 6 ? " we" : "");
       if (evs.length) {
         cell.type = "button";
         cell.dataset.day = k;

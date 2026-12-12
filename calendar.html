@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="style.css?v=cal1213">
 <script src="site.js?v=cal1213" defer></script>
 <script src="videos.js?v=cal1213" defer></script>
-<script src="calendar.js?v=cal1213b" defer></script>
+<script src="calendar.js?v=cal1213c" defer></script>
 <style>
   .cal-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
   @media (max-width: 920px) { .cal-layout { grid-template-columns: minmax(0, 1fr); } }
@@ -73,6 +73,13 @@
   .cal-cell.we .cal-num { color: #e1540c; }
   .cal-cell.today .cal-num { background: #e1540c; color: #fff; border-radius: 999px; width: 28px; height: 28px; display: grid; place-items: center; margin: -3px 0 0 -3px; }
   .cal-open { font: 700 11px var(--font-label); color: #e1540c; }
+  /* days already gone: grey paper and grey chips; today: a gold frame */
+  .cal-cell.past { background: #ece8e4; border-color: #e0dad4; color: #8f8780; }
+  .cal-cell.past .cal-num, .cal-cell.past.we .cal-num { color: #9a918a; }
+  .cal-cell.past .cal-chip { background: #a39a93; }
+  .cal-cell.past .cal-count, .cal-cell.past .cal-open { color: #8f8780; }
+  .cal-cell.today { border: 2px solid #d4a017; box-shadow: 0 0 0 3px rgba(212, 160, 23, .28), 0 6px 16px -8px rgba(212, 160, 23, .9); }
+  .cal-cell.today .cal-num { background: linear-gradient(135deg, #f5c542, #c8900c); color: #3a2a05; }
   .cal-chip { display: block; font: 600 12px/1.35 var(--font-body); padding: 3px 6px; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     background: var(--c); color: #fff; }
   .cal-chip.p-first { border-radius: 6px 0 0 6px; margin-right: -7px; }
