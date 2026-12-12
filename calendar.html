@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ปฏิทิน NSCT · ศนท. - NSCT</title>
+<meta name="description" content="ปฏิทิน NSCT: กำหนดการของ ศนท. - NSCT ตั้งแต่วันเปิดช่อง 14 ตุลาคม 2569">
+<meta name="theme-color" content="#0b0908">
+<meta property="og:title" content="ปฏิทิน NSCT · ศนท. - NSCT">
+<meta property="og:description" content="ปฏิทินกำหนดการของ ศนท. - NSCT">
+<meta property="og:image" content="https://nsct-org.github.io/assets/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/emblem-dark.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&family=Kanit:wght@200;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=cal1212">
+<script src="site.js?v=cal1212" defer></script>
+<script src="calendar.js?v=cal1212" defer></script>
+<style>
+  .cal-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
+  @media (max-width: 920px) { .cal-layout { grid-template-columns: minmax(0, 1fr); } }
+  .cal { min-width: 0; }
+  .cal-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 18px; }
+  .cal-btn { background: var(--orange); color: #fff; border: 0; border-radius: 999px; height: 42px; padding: 0 18px; font: 600 15px var(--font-body);
+    cursor: pointer; box-shadow: 0 6px 18px -8px rgba(255, 106, 26, .8); transition: background .2s, transform .2s; }
+  .cal-btn:hover:not(:disabled) { background: var(--orange-hot); transform: translateY(-1px); }
+  .cal-btn:disabled { opacity: .35; cursor: default; box-shadow: none; }
+  .cal-today { background: var(--ink-2); border: 1px solid var(--orange); color: var(--orange-hot); box-shadow: none; }
+  .cal-jump { background: var(--ink-2); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; height: 42px; padding: 0 12px; font: 500 15px var(--font-body); max-width: 100%; }
+
+  /* the wall calendar: a nail, a spiral of rings, a stack of paper pages */
+  .cal-wall { position: relative; padding-top: 34px; perspective: 1800px; max-width: 900px; margin-inline: auto; }
+  .cal-nail { position: absolute; top: 0; left: 50%; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #ffd3b0, #8f3006); box-shadow: 0 3px 6px rgba(0,0,0,.5); z-index: 6; }
+  .cal-nail::after { content: ""; position: absolute; top: 12px; left: 50%; width: 2px; height: 26px; background: #6b4a3a; transform: translateX(-50%) rotate(0deg); }
+  .cal-rings { position: absolute; top: 22px; left: 6%; right: 6%; display: flex; justify-content: space-between; z-index: 5; pointer-events: none; }
+  .cal-rings i { width: 12px; height: 34px; border-radius: 8px; border: 3px solid #d9d2cc; border-bottom-color: #8d847d;
+    background: transparent; box-shadow: 0 2px 3px rgba(0,0,0,.45); }
+  .cal-stack { position: relative; display: grid; transform-style: preserve-3d; }
+  .cal-under { position: absolute; left: 8px; right: 8px; bottom: -10px; height: 40px; border-radius: 0 0 16px 16px; background: #e8dfd6;
+    box-shadow: 0 6px 0 -1px #d8cdc2, 0 14px 30px rgba(0,0,0,.55); z-index: -1; }
+  .cal-page { grid-area: 1 / 1; background: #fffaf4; color: #2a1d15; border-radius: 16px; overflow: hidden; transform-origin: 50% 0;
+    box-shadow: 0 2px 0 #f0e6dc, 0 18px 40px -18px rgba(0,0,0,.6); backface-visibility: hidden; }
+  .cal-page.top { z-index: 2; }
+  .cal-page.flip-up { z-index: 3; animation: flipUp .75s cubic-bezier(.45, .05, .35, 1) forwards; }
+  .cal-page.flip-down { z-index: 3; animation: flipDown .75s cubic-bezier(.45, .05, .35, 1) both; }
+  .cal-page.fade { animation: calFade .35s both; }
+  @keyframes flipUp { 0% { transform: rotateX(0); } 60% { box-shadow: 0 40px 60px -20px rgba(0,0,0,.6); } 100% { transform: rotateX(-110deg); opacity: .0; } }
+  @keyframes flipDown { 0% { transform: rotateX(-110deg); opacity: 0; } 25% { opacity: 1; } 100% { transform: rotateX(0); } }
+  @keyframes calFade { from { opacity: 0; } }
+
+  .cal-head { position: relative; background: linear-gradient(135deg, #ff7a2b, #e1540c 55%, #b8420a); color: #fff; text-align: center;
+    padding: 46px 16px 18px; }
+  .cal-head::before { content: ""; position: absolute; top: 12px; left: 6%; right: 6%; height: 10px;
+    background: radial-gradient(circle, #2a1d15 0 4px, transparent 5px) 0 0 / calc(100% / 12) 10px repeat-x; opacity: .55; }
+  .cal-en { display: block; font: 600 12px var(--font-label); letter-spacing: .4em; opacity: .85; }
+  .cal-month { display: block; font: 800 clamp(34px, 6vw, 58px)/1.05 var(--font-display); text-shadow: 0 3px 0 rgba(0,0,0,.18); }
+  .cal-year { display: block; font: 600 15px var(--font-label); letter-spacing: .12em; opacity: .9; margin-top: 4px; }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; padding: clamp(10px, 2vw, 18px); }
+  .cal-dow { text-align: center; font: 700 13px var(--font-label); color: #8a6a55; padding: 2px 0 6px; letter-spacing: .06em; border-bottom: 2px solid #f1e3d6; }
+  .cal-dow.we { color: #e1540c; }
+  .cal-cell { position: relative; min-height: 96px; background: #fff; border: 1px solid #f0e2d5; border-radius: 10px; padding: 6px;
+    display: flex; flex-direction: column; gap: 4px; text-align: left; color: #2a1d15; font: inherit; min-width: 0; overflow: hidden; }
+  .cal-cell.out { background: transparent; border-color: transparent; }
+  .cal-cell.before { opacity: .4; }
+  .cal-cell.has { cursor: pointer; transition: border-color .2s, transform .2s, box-shadow .2s; }
+  .cal-cell.has:hover { border-color: #e1540c; transform: translateY(-1px); box-shadow: 0 6px 14px -8px rgba(225, 84, 12, .7); }
+  .cal-cell.picked { border-color: #e1540c; box-shadow: 0 0 0 2px #e1540c inset; }
+  .cal-num { font: 700 16px/1 var(--font-label); }
+  .cal-cell.we .cal-num { color: #e1540c; }
+  .cal-cell.today .cal-num { background: #e1540c; color: #fff; border-radius: 999px; width: 28px; height: 28px; display: grid; place-items: center; margin: -3px 0 0 -3px; }
+  .cal-open { font: 700 11px var(--font-label); color: #e1540c; }
+  .cal-chip { display: block; font: 600 12px/1.35 var(--font-body); padding: 3px 6px; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    background: var(--c); color: #fff; }
+  .cal-chip.p-first { border-radius: 6px 0 0 6px; margin-right: -7px; }
+  .cal-chip.p-mid { border-radius: 0; margin: 0 -7px; }
+  .cal-chip.p-last { border-radius: 0 6px 6px 0; margin-left: -7px; }
+  .k-politics { --c: #e1540c; }
+  .k-school { --c: #2f6fd8; }
+  .k-holiday { --c: #1f9d6b; }
+  .k-trip { --c: #9b5de5; }
+  @media (max-width: 640px) {
+    .cal-wall { padding-top: 28px; }
+    .cal-rings i { width: 8px; height: 26px; border-width: 2px; }
+    .cal-head { padding: 38px 10px 14px; }
+    .cal-grid { gap: 3px; padding: 8px; }
+    .cal-cell { min-height: 52px; padding: 4px; border-radius: 8px; }
+    .cal-chip { font-size: 0; height: 6px; padding: 0; border-radius: 3px; }
+    .cal-chip.p-first, .cal-chip.p-mid, .cal-chip.p-last { margin-left: 0; margin-right: 0; border-radius: 3px; }
+    .cal-open { font-size: 9px; }
+    .cal-num { font-size: 13px; }
+    .cal-cell.today .cal-num { width: 22px; height: 22px; }
+    .cal-btn { padding: 0 12px; font-size: 14px; }
+  }
+  .cal-legend { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 26px; font-size: 14px; color: var(--muted); }
+  .cal-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 4px; background: var(--c); margin-right: 6px; vertical-align: -1px; }
+  .cal-side { display: grid; gap: 16px; }
+  .cal-box { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--orange); border-radius: 18px; padding: 18px; }
+  .cal-box h2, .cal-box h3 { font: 700 20px/1.3 var(--font-display); margin: 0 0 12px; }
+  .cal-ev { border-left: 4px solid var(--c); padding: 8px 12px; margin-top: 10px; background: var(--ink-2); border-radius: 0 10px 10px 0; display: grid; gap: 2px; }
+  .cal-ev-kind { font: 600 12px var(--font-label); color: var(--c); letter-spacing: .04em; }
+  .cal-ev small, .cal-up small { color: var(--muted); }
+  .cal-up { display: grid; gap: 2px; width: 100%; text-align: left; background: var(--ink-2); color: var(--fg); border: 1px solid var(--line); border-left: 4px solid var(--c);
+    border-radius: 10px; padding: 9px 12px; margin-top: 8px; font: inherit; cursor: pointer; transition: border-color .2s; }
+  .cal-up:hover { border-color: var(--orange-hot); border-left-color: var(--c); }
+  .cal-up time { font: 600 13px var(--font-label); color: var(--c); }
+  .cal-hint { color: var(--muted); font-size: 14px; margin: 10px 0 0; text-align: center; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+
+<div class="curtain" aria-hidden="true"><b>ศนท.</b></div>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="ศนท. หน้าแรก">
+      <span class="badge-sm"><img src="assets/emblem-badge.jpg" alt="" width="44" height="44"></span>
+      <div><b>ศนท.</b><span>NSCT</span></div>
+    </a>
+    <button class="menu-btn" type="button" aria-label="เมนู" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+      <a href="./">หน้าแรก</a>
+      <a href="news">ข่าว</a>
+      <a href="calendar" aria-current="page">ปฏิทิน</a>
+      <a href="parties">พรรคการเมือง</a>
+      <a href="about">เกี่ยวกับเรา</a>
+      <a href="content">คอนเทนต์</a>
+      <a href="contact">ติดต่อเรา</a>
+      <a class="cta" href="https://www.youtube.com/channel/UCBhQ84tXMB9-YaUmZKiK6jA" target="_blank" rel="noopener">ติดตามบน YouTube</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero"><div class="wrap"><span class="eyebrow">NSCT Calendar</span><h1>ปฏิทิน <span class="hot">NSCT</span></h1><p class="lede">ปฏิทินของ ศนท. ตั้งแต่วันเปิดช่อง 14 ตุลาคม 2569 กดวันที่มีแถบสีเพื่อดูรายละเอียด</p></div></section>
+<section class="section" style="padding-top:clamp(32px,5vw,56px)">
+  <div class="wrap cal-layout">
+    <div class="cal" id="cal">
+      <div class="cal-bar">
+        <button class="cal-btn cal-prev" type="button" aria-label="เดือนก่อน">‹ เดือนก่อน</button>
+        <button class="cal-btn cal-today" type="button">เดือนนี้</button>
+        <button class="cal-btn cal-next" type="button" aria-label="เดือนถัดไป">เดือนถัดไป ›</button>
+        <select class="cal-jump" aria-label="เลือกเดือน"></select>
+      </div>
+      <div class="cal-wall">
+        <div class="cal-nail" aria-hidden="true"></div>
+        <div class="cal-rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cal-stack" aria-live="polite"></div>
+        <div class="cal-under" aria-hidden="true"></div>
+      </div>
+      <div class="cal-legend">
+        <span class="k-politics"><i></i>การเมือง</span>
+        <span class="k-school"><i></i>โรงเรียน</span>
+        <span class="k-holiday"><i></i>ปิดเทอม/วันหยุด</span>
+        <span class="k-trip"><i></i>เที่ยว</span>
+      </div>
+      <p class="cal-hint">พลิกหน้าด้วยปุ่ม ปุ่มลูกศรบนคีย์บอร์ด หรือปัดซ้าย-ขวาบนมือถือ · กดวันที่มีแถบสีเพื่อดูรายละเอียด</p>
+    </div>
+    <aside class="cal-side">
+      <div class="cal-box" id="cal-detail" hidden></div>
+      <div class="cal-box">
+        <h2>เร็ว ๆ นี้</h2>
+        <div id="cal-upcoming"></div>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./"><span class="badge-sm"><img src="assets/emblem-badge.jpg" alt="" width="44" height="44"></span><div><b>ศนท.</b><span>NSCT</span></div></a>
+        <p class="muted" style="margin-top:14px;max-width:38ch">ศูนย์กลางสหภาพนักเรียนนิสิตนักศึกษาแห่งประเทศไทย<br><span lang="en">National Student Coalition of Thailand</span><br>เล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยในภาษาของคนรุ่นใหม่</p>
+      </div>
+      <div>
+        <h4>เมนู</h4>
+        <ul>
+          <li><a href="news">ข่าวประจำวัน</a></li>
+          <li><a href="calendar">ปฏิทิน NSCT</a></li>
+          <li><a href="parties">พรรคการเมือง</a></li>
+          <li><a href="about">เกี่ยวกับเรา</a></li>
+          <li><a href="content">คอนเทนต์</a></li>
+          <li><a href="contact">ติดต่อเรา</a></li>
+          <li><a href="privacy">นโยบายความเป็นส่วนตัว</a></li>
+          <li><a class="studio-btn" href="https://nsct-studio.nsct-org.workers.dev/" target="_blank" rel="noopener">NSCT Studio <small>(เจ้าของช่องเท่านั้น)</small></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ติดตาม</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/channel/UCBhQ84tXMB9-YaUmZKiK6jA" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.youtube.com/playlist?list=PLZ_5bGJRwCBQ" target="_blank" rel="noopener">NSCT Music</a></li>
+          <li><a href="mailto:nsct.org@gmail.com">nsct.org@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine"><span>© <span data-year>2569</span> ศนท. · National Student Coalition of Thailand (NSCT)</span><span>ทำด้วยใจ เพื่อประชาธิปไตย</span></div>
+  </div>
+</footer>
+</body>
+</html>
