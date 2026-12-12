@@ -441,7 +441,7 @@ body.fade-out { opacity: 0; transition: opacity .18s ease !important; }
 
 @media (prefers-reduced-motion: reduce) {
   /* the news ticker keeps scrolling (slower, with a pause button); everything else stops */
-  *:not(.ticker-track):not(.ticker-label i), *::before, *::after { animation: none !important; transition: none !important; }
+  *:not(.ticker-track):not(.ticker-label i):not(.cal-page), *::before, *::after { animation: none !important; transition: none !important; }
   .ticker-track { animation-duration: 70s; }
   .motion .reveal, .motion .hero .fade, .motion .page-hero .fade, .motion .emblem-stage { opacity: 1 !important; transform: none !important; }
   .motion .hero h1 .line > span, .motion .page-hero h1 { transform: none !important; }

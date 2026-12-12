@@ -15,9 +15,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&family=Kanit:wght@200;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=nav1212">
-<script src="site.js?v=cal1212" defer></script>
-<script src="calendar.js?v=cal1212" defer></script>
+<link rel="stylesheet" href="style.css?v=cal1213">
+<script src="site.js?v=cal1213" defer></script>
+<script src="videos.js?v=cal1213" defer></script>
+<script src="calendar.js?v=cal1213" defer></script>
 <style>
   .cal-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
   @media (max-width: 920px) { .cal-layout { grid-template-columns: minmax(0, 1fr); } }
@@ -106,6 +107,17 @@
     border-radius: 10px; padding: 9px 12px; margin-top: 8px; font: inherit; cursor: pointer; transition: border-color .2s; }
   .cal-up:hover { border-color: var(--orange-hot); border-left-color: var(--c); }
   .cal-up time { font: 600 13px var(--font-label); color: var(--c); }
+  .cal-tabs { display: flex; gap: 6px; justify-content: center; margin: 0 auto 16px; padding: 5px; width: fit-content; max-width: 100%;
+    background: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; }
+  .cal-tab { border: 0; background: transparent; color: var(--fg); font: 600 15px var(--font-body); height: 40px; padding: 0 18px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .cal-tab[aria-selected="true"] { background: var(--orange); color: #fff; box-shadow: 0 6px 18px -8px rgba(255, 106, 26, .8); }
+  .k-full { --c: #e1540c; }
+  .k-short { --c: #c2185b; }
+  .cal-count { font: 700 11px var(--font-label); color: #e1540c; }
+  .cal-legend[hidden] { display: none; }
+  a.cal-ev { color: var(--fg); text-decoration: none; transition: background .2s; }
+  a.cal-ev:hover { background: var(--panel); }
+  @media (max-width: 640px) { .cal-tab { padding: 0 12px; font-size: 14px; } .cal-count { font-size: 9px; } }
   .cal-hint { color: var(--muted); font-size: 14px; margin: 10px 0 0; text-align: center; }
 </style>
 </head>
@@ -138,6 +150,10 @@
 <section class="section" style="padding-top:clamp(32px,5vw,56px)">
   <div class="wrap cal-layout">
     <div class="cal" id="cal">
+      <div class="cal-tabs" role="tablist" aria-label="เลือกปฏิทิน">
+        <button class="cal-tab" type="button" role="tab" data-mode="work" aria-selected="true">📅 ปฏิทินทำงาน</button>
+        <button class="cal-tab" type="button" role="tab" data-mode="clips" aria-selected="false">🎬 ปฏิทินลงคลิป</button>
+      </div>
       <div class="cal-bar">
         <button class="cal-btn cal-prev" type="button" aria-label="เดือนก่อน">‹ เดือนก่อน</button>
         <button class="cal-btn cal-today" type="button">เดือนนี้</button>
@@ -150,18 +166,23 @@
         <div class="cal-stack" aria-live="polite"></div>
         <div class="cal-under" aria-hidden="true"></div>
       </div>
-      <div class="cal-legend">
+      <div class="cal-legend" data-mode="work">
         <span class="k-politics"><i></i>การเมือง</span>
         <span class="k-school"><i></i>โรงเรียน</span>
         <span class="k-holiday"><i></i>ปิดเทอม/วันหยุด</span>
         <span class="k-trip"><i></i>เที่ยว</span>
+      </div>
+      <div class="cal-legend" data-mode="clips" hidden>
+        <span class="k-full"><i></i>คลิปเต็ม</span>
+        <span class="k-short"><i></i>Shorts</span>
+        <span>อัปเดตจาก YouTube อัตโนมัติทุก 3 ชั่วโมง · กดวันเพื่อเปิดคลิป</span>
       </div>
       <p class="cal-hint">พลิกหน้าด้วยปุ่ม ปุ่มลูกศรบนคีย์บอร์ด หรือปัดซ้าย-ขวาบนมือถือ · กดวันที่มีแถบสีเพื่อดูรายละเอียด</p>
     </div>
     <aside class="cal-side">
       <div class="cal-box" id="cal-detail" hidden></div>
       <div class="cal-box">
-        <h2>เร็ว ๆ นี้</h2>
+        <h2 id="cal-upcoming-title">เร็ว ๆ นี้</h2>
         <div id="cal-upcoming"></div>
       </div>
     </aside>
