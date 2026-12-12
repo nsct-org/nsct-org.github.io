@@ -1,10 +1,11 @@
 /* ปฏิทิน NSCT — a wall calendar whose pages flip over the rings (Oct 2026 – Dec 2027), with two calendars:
    "work" (appointments, the EVENTS list below) and "clips" (every clip the channel published, read from videos.js,
    which the site's GitHub Action refreshes every 3 hours).
-   Add an appointment: one line in EVENTS. Dates are Gregorian ISO (2026-12-12 = 12 ธ.ค. 2569).
+   Appointments are edited in NSCT Studio (ปฏิทิน tab) and read from its public endpoint; EVENTS below is only the
+   fallback shown if Studio cannot be reached. Dates are Gregorian ISO (2026-12-12 = 12 ธ.ค. 2569).
    kind: "politics" | "school" | "holiday" | "trip". end: last day (inclusive) for multi-day events. */
 (() => {
-  const EVENTS = [
+  let EVENTS = [
     { start: "2026-12-12", time: "15:00–17:00", title: "งานคุณเท้ง พรรคประชาชน", kind: "politics" },
     { start: "2026-12-13", time: "ทั้งวัน", title: "แข่งงานศิลปหัตถกรรมโรงเรียนคาทอลิก (Text Editor)", kind: "school" },
     { start: "2026-12-24", time: "", title: "เริ่มปิดเทอมคริสต์มาส-ปีใหม่", kind: "holiday" },
@@ -34,15 +35,16 @@
   const bkkTime = ts => { const t = new Date(new Date(ts).getTime() + 7 * 3600e3); return `${pad(t.getUTCHours())}:${pad(t.getUTCMinutes())}`; };
 
   // ---- the two calendars: day -> [item, position]
-  const work = {};
-  EVENTS.forEach(ev => {
+  const STUDIO = "https://nsct-studio.nsct-org.workers.dev/api/public/calendar";
+  let work = {};
+  const buildWork = () => { work = {}; EVENTS.forEach(ev => {
     const a = parse(ev.start), b = parse(ev.end || ev.start);
     for (let t = new Date(a.y, a.m, a.d); t <= new Date(b.y, b.m, b.d); t.setDate(t.getDate() + 1)) {
       const k = iso(t.getFullYear(), t.getMonth(), t.getDate());
       const pos = ev.end ? (k === ev.start ? "first" : k === ev.end ? "last" : "mid") : "one";
       (work[k] = work[k] || []).push([ev, pos]);
     }
-  });
+  }); DATA.work = work; };
   const clips = {};
   (window.NSCT_VIDEOS || []).forEach(v => {
     const k = bkk(v.published);
@@ -51,6 +53,7 @@
   });
   Object.values(clips).forEach(list => list.sort((a, b) => a[0].time.localeCompare(b[0].time)));
   const DATA = { work, clips };
+  buildWork();
 
   let mode = "work";
   try { if (localStorage.getItem("nsct-cal-mode") === "clips") mode = "clips"; } catch (e) { /* storage off */ }
@@ -276,4 +279,19 @@
   controls();
   side();
   if (mode === "work" && work[todayIso]) { picked = todayIso; show(todayIso); }
+
+  // the live list from NSCT Studio: redraw the open page in place (no flip) once it arrives
+  fetch(STUDIO, { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d || !Array.isArray(d.events)) return;
+    EVENTS = d.events;
+    buildWork();
+    if (mode !== "work") return;
+    const old = stack.querySelector(".cal-page.top");
+    if (busy || !old) return;
+    const fresh = page(cur);
+    fresh.classList.add("top");
+    old.replaceWith(fresh);
+    side();
+    if (picked && work[picked]) show(picked); else detail.hidden = true;
+  }).catch(() => { /* Studio unreachable: the built-in list stays */ });
 })();
