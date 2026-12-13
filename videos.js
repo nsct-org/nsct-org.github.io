@@ -257,7 +257,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-19T13:45:17Z",
-  "views": 553,
+  "views": 554,
   "sec": 527
  },
  {
@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 101,
+  "views": 102,
   "sec": 196
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 286,
+  "views": 289,
   "sec": 1320
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 265,
+  "views": 266,
   "sec": 816
  },
  {
@@ -1027,7 +1027,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-15T03:00:06Z",
-  "views": 36,
+  "views": 37,
   "sec": 1613
  },
  {
@@ -1127,7 +1127,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-20T08:00:10Z",
-  "views": 211,
+  "views": 212,
   "sec": 99
  },
  {
@@ -1147,7 +1147,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-21T10:00:33Z",
-  "views": 34,
+  "views": 35,
   "sec": 1092
  },
  {
@@ -1237,7 +1237,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-30T07:00:09Z",
-  "views": 76,
+  "views": 77,
   "sec": 659
  },
  {
@@ -1277,7 +1277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-02T10:00:35Z",
-  "views": 1216,
+  "views": 1217,
   "sec": 112
  },
  {
@@ -1317,7 +1317,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-05T03:00:12Z",
-  "views": 15,
+  "views": 17,
   "sec": 925
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 449,
+  "views": 561,
   "sec": 887
  },
  {
@@ -1417,7 +1417,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-09T10:00:20Z",
-  "views": 1405,
+  "views": 1407,
   "sec": 127
  },
  {
@@ -1427,7 +1427,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-10T07:00:31Z",
-  "views": 1297,
+  "views": 1307,
   "sec": 167
  },
  {
@@ -1437,7 +1437,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-10T10:00:19Z",
-  "views": 1428,
+  "views": 1437,
   "sec": 133
  },
  {
@@ -1447,7 +1447,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T07:00:18Z",
-  "views": 1112,
+  "views": 1123,
   "sec": 147
  },
  {
@@ -1457,7 +1457,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T10:00:30Z",
-  "views": 2211,
+  "views": 2374,
   "sec": 153
  },
  {
@@ -1467,7 +1467,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-12T03:00:07Z",
-  "views": 1266,
+  "views": 1294,
   "sec": 156
  },
  {
@@ -1477,7 +1477,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-12T06:00:38Z",
-  "views": 47,
+  "views": 49,
   "sec": 198
  },
  {
@@ -1487,7 +1487,47 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-12T09:00:17Z",
-  "views": 1348,
+  "views": 1349,
   "sec": 94
+ },
+ {
+  "id": "byQ9lncl9VE",
+  "cat": "debate",
+  "title": "ใครได้คะแนนมากสุด-น้อยสุด",
+  "full": false,
+  "short": true,
+  "published": "2026-12-13T03:00:12Z",
+  "views": 829,
+  "sec": 86
+ },
+ {
+  "id": "5F98y8Mj_6E",
+  "cat": "debate",
+  "title": "สรุปอภิปรายไม่ไว้วางใจ วันที่ 2 (8 ธ.ค. 69) เรื่องเงินและผลประโยชน์",
+  "full": true,
+  "short": false,
+  "published": "2026-12-13T06:00:27Z",
+  "views": 1,
+  "sec": 964
+ },
+ {
+  "id": "TeGDKBTqtp8",
+  "cat": "debate",
+  "title": "สรุปอภิปรายไม่ไว้วางใจ วันที่ 3 (9 ธ.ค. 69) รังสิมันต์ 2 ชั่วโมง และรัฐบาลตอบ",
+  "full": true,
+  "short": false,
+  "published": "2026-12-13T07:00:38Z",
+  "views": 0,
+  "sec": 743
+ },
+ {
+  "id": "jtH8n4d5YxI",
+  "cat": "debate",
+  "title": "สรุปอภิปรายไม่ไว้วางใจ วันที่ 4 (10 ธ.ค. 69) วันสุดท้ายก่อนลงมติ",
+  "full": true,
+  "short": false,
+  "published": "2026-12-13T08:00:38Z",
+  "views": 0,
+  "sec": 718
  }
 ];
