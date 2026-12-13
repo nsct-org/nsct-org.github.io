@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="style.css?v=cal1213">
 <script src="site.js?v=cal1213" defer></script>
 <script src="videos.js?v=cal1213" defer></script>
-<script src="calendar.js?v=cal1213d" defer></script>
+<script src="calendar.js?v=cal1214a" defer></script>
 <style>
   .cal-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
   @media (max-width: 920px) { .cal-layout { grid-template-columns: minmax(0, 1fr); } }
@@ -129,6 +129,29 @@
   a.cal-ev { color: var(--fg); text-decoration: none; transition: background .2s; }
   a.cal-ev:hover { background: var(--panel); }
   @media (max-width: 640px) { .cal-tab { padding: 0 12px; font-size: 14px; } .cal-count { font-size: 9px; } }
+  /* appointments with details: a thumbnail and "ดูรายละเอียด" in the side panel, a big card on click */
+  .cal-chip.has-more::after { content: " ✦"; }
+  button.cal-ev { width: 100%; text-align: left; font: inherit; color: var(--fg); cursor: pointer; border-top: 0; border-right: 0; border-bottom: 0; transition: background .2s, transform .2s; }
+  button.cal-ev:hover { background: var(--panel); transform: translateX(2px); }
+  .cal-ev-thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; margin-bottom: 6px; }
+  .cal-ev-more { font: 600 13px var(--font-label); color: var(--orange-hot); margin-top: 4px; }
+  .cal-card { border: 0; padding: 0; background: transparent; max-width: min(860px, calc(100vw - 24px)); width: 100%; max-height: calc(100dvh - 24px); color: var(--fg); }
+  .cal-card::backdrop { background: rgba(10, 6, 4, .72); backdrop-filter: blur(4px); }
+  .cal-card[open] { animation: cardIn .35s cubic-bezier(.2, .8, .2, 1); }
+  @keyframes cardIn { from { opacity: 0; transform: translateY(24px) scale(.97); } }
+  .cal-card-box { position: relative; background: var(--panel); border: 1px solid var(--line); border-top: 6px solid var(--c); border-radius: 20px;
+    padding: clamp(18px, 3vw, 30px); display: grid; gap: 12px; max-height: calc(100dvh - 24px); overflow: auto; }
+  .cal-card-x { position: absolute; top: 12px; right: 12px; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: var(--ink-2); color: var(--fg); font-size: 16px; cursor: pointer; }
+  .cal-card-kind { font: 600 13px var(--font-label); color: var(--c); letter-spacing: .04em; }
+  .cal-card h2 { margin: 0; padding-right: 44px; font: 700 clamp(22px, 3.4vw, 32px)/1.25 var(--font-display); }
+  .cal-card-when { margin: 0; color: var(--muted); }
+  .cal-card-img { width: 100%; max-height: 60vh; object-fit: contain; background: #000; border-radius: 12px; }
+  .cal-card-strip { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+  .cal-card-strip button { flex: none; width: 84px; height: 60px; padding: 0; border: 2px solid var(--line); border-radius: 8px; overflow: hidden; cursor: pointer; background: none; }
+  .cal-card-strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cal-card-text { white-space: pre-wrap; line-height: 1.7; overflow-wrap: anywhere; }
+  .cal-card-text a, .cal-card-link { color: var(--orange-hot); }
+  .cal-card-link { justify-self: start; font-weight: 600; }
   .cal-hint { color: var(--muted); font-size: 14px; margin: 10px 0 0; text-align: center; }
 </style>
 </head>

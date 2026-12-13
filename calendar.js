@@ -36,6 +36,57 @@
 
   // ---- the two calendars: day -> [item, position]
   const STUDIO = "https://nsct-studio.nsct-org.workers.dev/api/public/calendar";
+  const IMG = ref => ref.startsWith("img:") ? `https://nsct-studio.nsct-org.workers.dev/api/public/img/${ref.slice(4)}` : ref;
+
+  // the big card: an appointment's pictures, text and link (added in NSCT Studio)
+  const card = document.createElement("dialog");
+  card.className = "cal-card";
+  document.body.append(card);
+  card.addEventListener("click", e => { if (e.target === card) card.close(); });
+  function openCard(ev) {
+    card.replaceChildren();
+    const box = document.createElement("div");
+    box.className = `cal-card-box k-${ev.kind}`;
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "cal-card-x", textContent: "✕" });
+    x.setAttribute("aria-label", "ปิด");
+    x.addEventListener("click", () => card.close());
+    const kind = Object.assign(document.createElement("span"), { className: "cal-card-kind", textContent: KIND[ev.kind] || "" });
+    const h = Object.assign(document.createElement("h2"), { textContent: ev.title });
+    const when = Object.assign(document.createElement("p"), { className: "cal-card-when",
+      textContent: (ev.end ? `${thai(ev.start)} – ${thai(ev.end)}` : thai(ev.start)) + (ev.time ? ` · ${ev.time}` : "") });
+    box.append(x, kind, h, when);
+    const imgs = ev.images || [];
+    if (imgs.length) {
+      const big = Object.assign(document.createElement("img"), { className: "cal-card-img", src: IMG(imgs[0]), alt: ev.title, loading: "lazy" });
+      box.append(big);
+      if (imgs.length > 1) {
+        const strip = document.createElement("div");
+        strip.className = "cal-card-strip";
+        imgs.forEach((r, i) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.setAttribute("aria-label", `รูปที่ ${i + 1}`);
+          b.append(Object.assign(document.createElement("img"), { src: IMG(r), alt: "", loading: "lazy" }));
+          b.addEventListener("click", () => { big.src = IMG(r); });
+          strip.append(b);
+        });
+        box.append(strip);
+      }
+    }
+    if (ev.details) {
+      const p = document.createElement("div");
+      p.className = "cal-card-text";
+      // plain text with line breaks; web addresses become links (no HTML from the data)
+      ev.details.split(/(https:\/\/[^\s]+)/).forEach(part => {
+        if (/^https:\/\//.test(part)) p.append(Object.assign(document.createElement("a"), { href: part, textContent: part, target: "_blank", rel: "noopener" }));
+        else p.append(document.createTextNode(part));
+      });
+      box.append(p);
+    }
+    if (ev.link) box.append(Object.assign(document.createElement("a"), { className: "cal-card-link", href: ev.link, target: "_blank", rel: "noopener", textContent: "เปิดลิงก์ ↗" }));
+    card.append(box);
+    card.showModal();
+  }
   let work = {};
   const buildWork = () => { work = {}; EVENTS.forEach(ev => {
     const a = parse(ev.start), b = parse(ev.end || ev.start);
@@ -131,7 +182,9 @@
         });
         if (sh && full.length === 0 && evs.length > 2) cell.lastChild.title = `+${evs.length - 2}`;
       } else {
-        evs.forEach(([ev, pos]) => cell.append(Object.assign(document.createElement("span"), { className: `cal-chip k-${ev.kind} p-${pos}`, textContent: chipText(ev, pos) })));
+        evs.forEach(([ev, pos]) => cell.append(Object.assign(document.createElement("span"), {
+          className: `cal-chip k-${ev.kind} p-${pos}${(ev.details || ev.images || ev.link) && (pos === "one" || pos === "first") ? " has-more" : ""}`,
+          textContent: chipText(ev, pos) })));
       }
       grid.append(cell);
     }
@@ -180,7 +233,8 @@
     h.textContent = thai(k) + (mode === "clips" ? ` · ${evs.length} คลิป` : "");
     detail.append(h);
     evs.forEach(([ev]) => {
-      const row = document.createElement(mode === "clips" && !ev.scheduled ? "a" : "div");
+      const more = mode === "work" && (ev.details || (ev.images || []).length || ev.link);
+      const row = document.createElement(mode === "clips" && !ev.scheduled ? "a" : more ? "button" : "div");
       row.className = `cal-ev k-${ev.kind}${ev.scheduled ? " sched" : ""}`;
       row.innerHTML = `<span class="cal-ev-kind"></span><b></b><small></small>`;
       row.querySelector(".cal-ev-kind").textContent = (KIND[ev.kind] || "") + (ev.scheduled ? " · ตั้งเวลาไว้" : "");
@@ -194,6 +248,13 @@
         row.querySelector("small").textContent = `ลง ${ev.time} น. · ${Number(ev.views || 0).toLocaleString("th-TH")} วิว`;
       } else {
         row.querySelector("small").textContent = ev.end ? `${thai(ev.start)} – ${thai(ev.end)}` : (ev.time || "");
+        if (more) {
+          row.type = "button";
+          row.classList.add("has-more");
+          if ((ev.images || []).length) row.prepend(Object.assign(document.createElement("img"), { className: "cal-ev-thumb", src: IMG(ev.images[0]), alt: "", loading: "lazy" }));
+          row.append(Object.assign(document.createElement("span"), { className: "cal-ev-more", textContent: "ดูรายละเอียด ›" }));
+          row.addEventListener("click", () => openCard(ev));
+        }
       }
       detail.append(row);
     });
