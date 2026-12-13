@@ -46,7 +46,7 @@
   function openCard(ev) {
     card.replaceChildren();
     const box = document.createElement("div");
-    box.className = `cal-card-box k-${ev.kind}`;
+    box.className = `cal-card-box k-${ev.kind}${ev.important ? " important" : ""}`;
     const x = Object.assign(document.createElement("button"), { type: "button", className: "cal-card-x", textContent: "✕" });
     x.setAttribute("aria-label", "ปิด");
     x.addEventListener("click", () => card.close());
@@ -164,7 +164,7 @@
       const evs = byDay[k] || [];
       const col = (lead + d - 1) % 7;
       const cell = document.createElement(evs.length ? "button" : "div");
-      cell.className = "cal-cell" + (k === todayIso ? " today" : "") + (k === picked ? " picked" : "") +
+      cell.className = "cal-cell" + (k === todayIso ? " today" : "") + (k === picked ? " picked" : "") + (evs.some(([e]) => e.important) ? " important" : "") +
         (evs.length ? " has" : "") + (k < OPEN_DAY ? " before" : "") + (k < todayIso ? " past" : "") + (col === 0 || col === 6 ? " we" : "");
       if (evs.length) {
         cell.type = "button";
@@ -183,7 +183,7 @@
         if (sh && full.length === 0 && evs.length > 2) cell.lastChild.title = `+${evs.length - 2}`;
       } else {
         evs.forEach(([ev, pos]) => cell.append(Object.assign(document.createElement("span"), {
-          className: `cal-chip k-${ev.kind} p-${pos}${(ev.details || ev.images || ev.link) && (pos === "one" || pos === "first") ? " has-more" : ""}`,
+          className: `cal-chip k-${ev.kind} p-${pos}${(ev.details || ev.images || ev.link) && (pos === "one" || pos === "first") ? " has-more" : ""}${ev.important ? " important" : ""}`,
           textContent: chipText(ev, pos) })));
       }
       grid.append(cell);
@@ -235,7 +235,7 @@
     evs.forEach(([ev]) => {
       const more = mode === "work" && (ev.details || (ev.images || []).length || ev.link);
       const row = document.createElement(mode === "clips" && !ev.scheduled ? "a" : more ? "button" : "div");
-      row.className = `cal-ev k-${ev.kind}${ev.scheduled ? " sched" : ""}`;
+      row.className = `cal-ev k-${ev.kind}${ev.scheduled ? " sched" : ""}${ev.important ? " important" : ""}`;
       row.innerHTML = `<span class="cal-ev-kind"></span><b></b><small></small>`;
       row.querySelector(".cal-ev-kind").textContent = (KIND[ev.kind] || "") + (ev.scheduled ? " · ตั้งเวลาไว้" : "");
       row.querySelector("b").textContent = ev.title;

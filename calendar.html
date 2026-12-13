@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="style.css?v=cal1213">
 <script src="site.js?v=cal1213" defer></script>
 <script src="videos.js?v=cal1213" defer></script>
-<script src="calendar.js?v=cal1214a" defer></script>
+<script src="calendar.js?v=cal1214b" defer></script>
 <style>
   .cal-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
   @media (max-width: 920px) { .cal-layout { grid-template-columns: minmax(0, 1fr); } }
@@ -152,6 +152,12 @@
   .cal-card-text { white-space: pre-wrap; line-height: 1.7; overflow-wrap: anywhere; }
   .cal-card-text a, .cal-card-link { color: var(--orange-hot); }
   .cal-card-link { justify-self: start; font-weight: 600; }
+  /* important appointments (ticked in NSCT Studio): gold frame on the day, the chip, the side row and the card */
+  .cal-cell.important { border: 2px solid #d4a017; background: linear-gradient(180deg, #fff8e1, #fff); box-shadow: 0 4px 14px -6px rgba(212, 160, 23, .8); }
+  .cal-cell.important.past { background: linear-gradient(180deg, #f3ecd9, #ece8e4); }
+  .cal-chip.important { box-shadow: inset 0 0 0 2px #f5c542; }
+  .cal-ev.important { box-shadow: 0 0 0 2px #d4a017; border-radius: 10px; }
+  .cal-card-box.important { border: 2px solid #d4a017; border-top: 6px solid #d4a017; box-shadow: 0 0 40px rgba(212, 160, 23, .35); }
   .cal-hint { color: var(--muted); font-size: 14px; margin: 10px 0 0; text-align: center; }
 </style>
 </head>
