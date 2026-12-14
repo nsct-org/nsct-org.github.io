@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 180,
+  "views": 183,
   "sec": 64
  },
  {
@@ -347,7 +347,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-21T13:15:24Z",
-  "views": 1127,
+  "views": 1128,
   "sec": 115
  },
  {
@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 102,
+  "views": 103,
   "sec": 196
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 289,
+  "views": 294,
   "sec": 1320
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 266,
+  "views": 270,
   "sec": 816
  },
  {
@@ -987,7 +987,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-11T10:00:11Z",
-  "views": 126,
+  "views": 128,
   "sec": 70
  },
  {
@@ -1037,7 +1037,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-15T11:00:19Z",
-  "views": 613,
+  "views": 614,
   "sec": 134
  },
  {
@@ -1097,7 +1097,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-18T10:00:32Z",
-  "views": 730,
+  "views": 732,
   "sec": 152
  },
  {
@@ -1197,7 +1197,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-26T07:00:16Z",
-  "views": 365,
+  "views": 366,
   "sec": 169
  },
  {
@@ -1237,7 +1237,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-30T07:00:09Z",
-  "views": 82,
+  "views": 86,
   "sec": 659
  },
  {
@@ -1277,7 +1277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-02T10:00:35Z",
-  "views": 1217,
+  "views": 1218,
   "sec": 112
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 663,
+  "views": 719,
   "sec": 887
  },
  {
@@ -1417,7 +1417,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-09T10:00:20Z",
-  "views": 1408,
+  "views": 1410,
   "sec": 127
  },
  {
@@ -1427,7 +1427,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-10T07:00:31Z",
-  "views": 1316,
+  "views": 1322,
   "sec": 167
  },
  {
@@ -1437,7 +1437,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-10T10:00:19Z",
-  "views": 1456,
+  "views": 1459,
   "sec": 133
  },
  {
@@ -1447,7 +1447,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T07:00:18Z",
-  "views": 1136,
+  "views": 1142,
   "sec": 147
  },
  {
@@ -1457,7 +1457,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T10:00:30Z",
-  "views": 2658,
+  "views": 2886,
   "sec": 153
  },
  {
@@ -1467,7 +1467,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-12T03:00:07Z",
-  "views": 1323,
+  "views": 1338,
   "sec": 156
  },
  {
@@ -1477,7 +1477,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-12T06:00:38Z",
-  "views": 50,
+  "views": 55,
   "sec": 198
  },
  {
@@ -1497,7 +1497,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-13T03:00:12Z",
-  "views": 1193,
+  "views": 1269,
   "sec": 86
  },
  {
@@ -1507,7 +1507,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T06:00:27Z",
-  "views": 72,
+  "views": 80,
   "sec": 964
  },
  {
@@ -1517,7 +1517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T07:00:38Z",
-  "views": 67,
+  "views": 71,
   "sec": 743
  },
  {
@@ -1527,7 +1527,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T08:00:38Z",
-  "views": 109,
+  "views": 141,
   "sec": 718
  },
  {
@@ -1537,7 +1537,27 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-13T11:00:31Z",
-  "views": 1614,
+  "views": 1624,
   "sec": 120
+ },
+ {
+  "id": "pXDLxR6aDH4",
+  "cat": "debate",
+  "title": "ทุนเทา ดีเซล และรัฐบาลตอบ",
+  "full": false,
+  "short": true,
+  "published": "2026-12-14T07:00:29Z",
+  "views": 1065,
+  "sec": 137
+ },
+ {
+  "id": "PyDOcQmvJtM",
+  "cat": "debate",
+  "title": "ฝ่ายค้านอภิปราย",
+  "full": false,
+  "short": true,
+  "published": "2026-12-14T10:00:42Z",
+  "views": 2453,
+  "sec": 122
  }
 ];
