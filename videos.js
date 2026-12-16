@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 184,
+  "views": 185,
   "sec": 64
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 297,
+  "views": 300,
   "sec": 1320
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 272,
+  "views": 273,
   "sec": 816
  },
  {
@@ -1277,7 +1277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-02T10:00:35Z",
-  "views": 1219,
+  "views": 1220,
   "sec": 112
  },
  {
@@ -1397,7 +1397,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-08T07:00:05Z",
-  "views": 584,
+  "views": 585,
   "sec": 75
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 753,
+  "views": 775,
   "sec": 887
  },
  {
@@ -1447,7 +1447,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T07:00:18Z",
-  "views": 1144,
+  "views": 1146,
   "sec": 147
  },
  {
@@ -1467,7 +1467,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-12T03:00:07Z",
-  "views": 1345,
+  "views": 1348,
   "sec": 156
  },
  {
@@ -1497,7 +1497,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-13T03:00:12Z",
-  "views": 1274,
+  "views": 1291,
   "sec": 86
  },
  {
@@ -1507,7 +1507,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T06:00:27Z",
-  "views": 83,
+  "views": 91,
   "sec": 964
  },
  {
@@ -1517,7 +1517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T07:00:38Z",
-  "views": 72,
+  "views": 74,
   "sec": 743
  },
  {
@@ -1547,7 +1547,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-14T07:00:29Z",
-  "views": 1088,
+  "views": 1097,
   "sec": 137
  },
  {
@@ -1557,7 +1557,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-14T10:00:42Z",
-  "views": 2632,
+  "views": 2629,
   "sec": 122
  },
  {
@@ -1567,7 +1567,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-15T07:00:20Z",
-  "views": 1355,
+  "views": 1453,
   "sec": 118
  },
  {
@@ -1577,7 +1577,17 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-15T10:00:18Z",
-  "views": 798,
+  "views": 1031,
   "sec": 72
+ },
+ {
+  "id": "kYtqbw1QSAA",
+  "cat": "debate",
+  "title": "ประชาธิปัตย์ · รองนายกฯ",
+  "full": false,
+  "short": true,
+  "published": "2026-12-16T07:00:21Z",
+  "views": 497,
+  "sec": 125
  }
 ];
