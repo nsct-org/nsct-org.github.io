@@ -17,7 +17,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-14T17:11:02Z",
-  "views": 476,
+  "views": 477,
   "sec": 48
  },
  {
@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 185,
+  "views": 186,
   "sec": 64
  },
  {
@@ -247,7 +247,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-19T13:00:31Z",
-  "views": 630,
+  "views": 632,
   "sec": 95
  },
  {
@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 104,
+  "views": 105,
   "sec": 196
  },
  {
@@ -507,7 +507,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-26T08:45:18Z",
-  "views": 282,
+  "views": 285,
   "sec": 176
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 278,
+  "views": 281,
   "sec": 816
  },
  {
@@ -1237,7 +1237,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-30T07:00:09Z",
-  "views": 87,
+  "views": 89,
   "sec": 659
  },
  {
@@ -1397,7 +1397,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-08T07:00:05Z",
-  "views": 587,
+  "views": 588,
   "sec": 75
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 816,
+  "views": 829,
   "sec": 887
  },
  {
@@ -1437,7 +1437,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-10T10:00:19Z",
-  "views": 1461,
+  "views": 1462,
   "sec": 133
  },
  {
@@ -1477,7 +1477,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-12T06:00:38Z",
-  "views": 66,
+  "views": 72,
   "sec": 198
  },
  {
@@ -1497,7 +1497,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-13T03:00:12Z",
-  "views": 1296,
+  "views": 1297,
   "sec": 86
  },
  {
@@ -1507,7 +1507,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T06:00:27Z",
-  "views": 181,
+  "views": 220,
   "sec": 964
  },
  {
@@ -1517,7 +1517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T07:00:38Z",
-  "views": 107,
+  "views": 114,
   "sec": 743
  },
  {
@@ -1527,7 +1527,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T08:00:38Z",
-  "views": 212,
+  "views": 228,
   "sec": 718
  },
  {
@@ -1547,7 +1547,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-14T07:00:29Z",
-  "views": 1108,
+  "views": 1114,
   "sec": 137
  },
  {
@@ -1567,7 +1567,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-15T07:00:20Z",
-  "views": 1504,
+  "views": 1517,
   "sec": 118
  },
  {
@@ -1577,7 +1577,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-15T10:00:18Z",
-  "views": 1038,
+  "views": 1039,
   "sec": 72
  },
  {
@@ -1587,7 +1587,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T07:00:21Z",
-  "views": 1027,
+  "views": 1062,
   "sec": 125
  },
  {
@@ -1597,7 +1597,27 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T10:00:01Z",
-  "views": 1245,
+  "views": 1274,
   "sec": 118
+ },
+ {
+  "id": "LQlxRB0IKjU",
+  "cat": "debate",
+  "title": "บุญเลิศ แสงพันธ์",
+  "full": false,
+  "short": true,
+  "published": "2026-12-17T07:00:31Z",
+  "views": 739,
+  "sec": 40
+ },
+ {
+  "id": "qmud4oHqQOU",
+  "cat": "debate",
+  "title": "นายกฯ · ผู้นำฝ่ายค้าน",
+  "full": false,
+  "short": true,
+  "published": "2026-12-17T10:00:41Z",
+  "views": 629,
+  "sec": 121
  }
 ];
