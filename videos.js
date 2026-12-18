@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 105,
+  "views": 107,
   "sec": 196
  },
  {
@@ -597,7 +597,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-29T12:11:03Z",
-  "views": 308,
+  "views": 309,
   "sec": 1320
  },
  {
@@ -757,7 +757,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-31T03:00:19Z",
-  "views": 555,
+  "views": 559,
   "sec": 1001
  },
  {
@@ -897,7 +897,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-07T07:00:15Z",
-  "views": 251,
+  "views": 252,
   "sec": 99
  },
  {
@@ -907,7 +907,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-07T10:00:33Z",
-  "views": 1009,
+  "views": 1010,
   "sec": 83
  },
  {
@@ -1017,7 +1017,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-13T07:00:35Z",
-  "views": 118,
+  "views": 120,
   "sec": 90
  },
  {
@@ -1277,7 +1277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-02T10:00:35Z",
-  "views": 1221,
+  "views": 1223,
   "sec": 112
  },
  {
@@ -1347,7 +1347,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-06T03:00:03Z",
-  "views": 1,
+  "views": 2,
   "sec": 103
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 851,
+  "views": 862,
   "sec": 887
  },
  {
@@ -1417,7 +1417,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-09T10:00:20Z",
-  "views": 1411,
+  "views": 1412,
   "sec": 127
  },
  {
@@ -1477,7 +1477,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-12T06:00:38Z",
-  "views": 82,
+  "views": 84,
   "sec": 198
  },
  {
@@ -1507,7 +1507,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T06:00:27Z",
-  "views": 262,
+  "views": 273,
   "sec": 964
  },
  {
@@ -1517,7 +1517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T07:00:38Z",
-  "views": 122,
+  "views": 126,
   "sec": 743
  },
  {
@@ -1537,7 +1537,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-13T11:00:31Z",
-  "views": 1625,
+  "views": 1627,
   "sec": 120
  },
  {
@@ -1547,7 +1547,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-14T07:00:29Z",
-  "views": 1120,
+  "views": 1121,
   "sec": 137
  },
  {
@@ -1557,7 +1557,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-14T10:00:42Z",
-  "views": 2630,
+  "views": 2631,
   "sec": 122
  },
  {
@@ -1567,7 +1567,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-15T07:00:20Z",
-  "views": 1534,
+  "views": 1539,
   "sec": 118
  },
  {
@@ -1587,7 +1587,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T07:00:21Z",
-  "views": 1108,
+  "views": 1135,
   "sec": 125
  },
  {
@@ -1597,7 +1597,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T10:00:01Z",
-  "views": 1324,
+  "views": 1344,
   "sec": 118
  },
  {
@@ -1607,7 +1607,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T07:00:31Z",
-  "views": 1125,
+  "views": 1168,
   "sec": 40
  },
  {
@@ -1617,7 +1617,27 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T10:00:41Z",
-  "views": 1435,
+  "views": 1661,
   "sec": 121
+ },
+ {
+  "id": "AtF96vtQSv0",
+  "cat": "debate",
+  "title": "รังสิมันต์ อภิปราย 2 ชั่วโมง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-18T07:00:14Z",
+  "views": 885,
+  "sec": 112
+ },
+ {
+  "id": "9ZfekxsQ2kw",
+  "cat": "debate",
+  "title": "รัฐบาลตอบ และสภาห้ามสื่อ",
+  "full": false,
+  "short": true,
+  "published": "2026-12-18T10:00:32Z",
+  "views": 848,
+  "sec": 73
  }
 ];
