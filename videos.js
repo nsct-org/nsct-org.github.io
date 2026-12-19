@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 192,
+  "views": 193,
   "sec": 64
  },
  {
@@ -177,7 +177,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-17T12:15:32Z",
-  "views": 1415,
+  "views": 1417,
   "sec": 62
  },
  {
@@ -227,7 +227,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-19T10:00:37Z",
-  "views": 438,
+  "views": 439,
   "sec": 776
  },
  {
@@ -757,7 +757,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-31T03:00:19Z",
-  "views": 565,
+  "views": 568,
   "sec": 1001
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 282,
+  "views": 287,
   "sec": 816
  },
  {
@@ -897,7 +897,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-07T07:00:15Z",
-  "views": 252,
+  "views": 253,
   "sec": 99
  },
  {
@@ -907,7 +907,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-07T10:00:33Z",
-  "views": 1010,
+  "views": 1012,
   "sec": 83
  },
  {
@@ -1127,7 +1127,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-20T08:00:10Z",
-  "views": 213,
+  "views": 214,
   "sec": 99
  },
  {
@@ -1147,7 +1147,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-21T10:00:33Z",
-  "views": 35,
+  "views": 36,
   "sec": 1092
  },
  {
@@ -1277,7 +1277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-02T10:00:35Z",
-  "views": 1223,
+  "views": 1224,
   "sec": 112
  },
  {
@@ -1327,7 +1327,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-05T07:00:19Z",
-  "views": 225,
+  "views": 227,
   "sec": 168
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 885,
+  "views": 886,
   "sec": 887
  },
  {
@@ -1457,7 +1457,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-11T10:00:30Z",
-  "views": 2973,
+  "views": 2974,
   "sec": 153
  },
  {
@@ -1507,7 +1507,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T06:00:27Z",
-  "views": 298,
+  "views": 307,
   "sec": 964
  },
  {
@@ -1517,7 +1517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T07:00:38Z",
-  "views": 128,
+  "views": 139,
   "sec": 743
  },
  {
@@ -1527,7 +1527,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T08:00:38Z",
-  "views": 233,
+  "views": 236,
   "sec": 718
  },
  {
@@ -1587,7 +1587,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T07:00:21Z",
-  "views": 1171,
+  "views": 1173,
   "sec": 125
  },
  {
@@ -1597,7 +1597,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T10:00:01Z",
-  "views": 1347,
+  "views": 1355,
   "sec": 118
  },
  {
@@ -1607,7 +1607,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T07:00:31Z",
-  "views": 1207,
+  "views": 1224,
   "sec": 40
  },
  {
@@ -1617,7 +1617,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T10:00:41Z",
-  "views": 2177,
+  "views": 2257,
   "sec": 121
  },
  {
@@ -1627,7 +1627,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T07:00:14Z",
-  "views": 1001,
+  "views": 1012,
   "sec": 112
  },
  {
@@ -1637,7 +1637,27 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T10:00:32Z",
-  "views": 1254,
+  "views": 1263,
   "sec": 73
+ },
+ {
+  "id": "mZSvhqW4Bu0",
+  "cat": "debate",
+  "title": "รัฐมนตรีชี้แจง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-19T06:00:09Z",
+  "views": 531,
+  "sec": 116
+ },
+ {
+  "id": "AbZRiVY__lk",
+  "cat": "debate",
+  "title": "รักชนก กับ TH-AI Passport",
+  "full": false,
+  "short": true,
+  "published": "2026-12-19T09:00:21Z",
+  "views": 256,
+  "sec": 112
  }
 ];
