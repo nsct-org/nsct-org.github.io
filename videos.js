@@ -757,7 +757,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-31T03:00:19Z",
-  "views": 579,
+  "views": 580,
   "sec": 1001
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 908,
+  "views": 910,
   "sec": 887
  },
  {
@@ -1587,7 +1587,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T07:00:21Z",
-  "views": 1185,
+  "views": 1189,
   "sec": 125
  },
  {
@@ -1607,7 +1607,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T07:00:31Z",
-  "views": 1252,
+  "views": 1255,
   "sec": 40
  },
  {
@@ -1617,7 +1617,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T10:00:41Z",
-  "views": 2306,
+  "views": 2308,
   "sec": 121
  },
  {
@@ -1627,7 +1627,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T07:00:14Z",
-  "views": 1023,
+  "views": 1025,
   "sec": 112
  },
  {
@@ -1637,7 +1637,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T10:00:32Z",
-  "views": 1277,
+  "views": 1279,
   "sec": 73
  },
  {
@@ -1647,7 +1647,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-19T06:00:09Z",
-  "views": 913,
+  "views": 936,
   "sec": 116
  },
  {
@@ -1657,7 +1657,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-19T09:00:21Z",
-  "views": 927,
+  "views": 935,
   "sec": 112
  },
  {
@@ -1679,5 +1679,15 @@ window.NSCT_VIDEOS = [
   "published": "2026-12-20T03:00:38Z",
   "views": 254,
   "sec": 150
+ },
+ {
+  "id": "_Qn4a46pq_g",
+  "cat": "debate",
+  "title": "คดียิง สส. · กลาโหมตอบ",
+  "full": false,
+  "short": true,
+  "published": "2026-12-20T06:00:39Z",
+  "views": 9,
+  "sec": 113
  }
 ];
