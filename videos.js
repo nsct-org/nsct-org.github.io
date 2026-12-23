@@ -307,7 +307,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T13:15:39Z",
-  "views": 1221,
+  "views": 1222,
   "sec": 93
  },
  {
@@ -317,7 +317,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-21T07:00:14Z",
-  "views": 1176,
+  "views": 1178,
   "sec": 62
  },
  {
@@ -347,7 +347,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-21T13:15:24Z",
-  "views": 1129,
+  "views": 1130,
   "sec": 115
  },
  {
@@ -437,7 +437,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-24T09:30:14Z",
-  "views": 307,
+  "views": 308,
   "sec": 119
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 305,
+  "views": 307,
   "sec": 816
  },
  {
@@ -1197,7 +1197,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-26T07:00:16Z",
-  "views": 367,
+  "views": 368,
   "sec": 169
  },
  {
@@ -1257,7 +1257,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-01T10:00:21Z",
-  "views": 182,
+  "views": 183,
   "sec": 93
  },
  {
@@ -1277,7 +1277,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-02T10:00:35Z",
-  "views": 1226,
+  "views": 1228,
   "sec": 112
  },
  {
@@ -1327,7 +1327,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-05T07:00:19Z",
-  "views": 230,
+  "views": 232,
   "sec": 168
  },
  {
@@ -1607,7 +1607,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T07:00:31Z",
-  "views": 1293,
+  "views": 1302,
   "sec": 40
  },
  {
@@ -1617,7 +1617,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T10:00:41Z",
-  "views": 2479,
+  "views": 2480,
   "sec": 121
  },
  {
@@ -1627,7 +1627,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T07:00:14Z",
-  "views": 1047,
+  "views": 1048,
   "sec": 112
  },
  {
@@ -1677,7 +1677,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-20T03:00:38Z",
-  "views": 866,
+  "views": 865,
   "sec": 150
  },
  {
@@ -1707,7 +1707,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-20T12:00:27Z",
-  "views": 1015,
+  "views": 1017,
   "sec": 82
  },
  {
@@ -1717,7 +1717,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-21T07:00:17Z",
-  "views": 1260,
+  "views": 1265,
   "sec": 78
  },
  {
@@ -1727,7 +1727,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-21T10:00:15Z",
-  "views": 1166,
+  "views": 1178,
   "sec": 124
  },
  {
@@ -1737,7 +1737,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-22T07:00:18Z",
-  "views": 1244,
+  "views": 1287,
   "sec": 119
  },
  {
@@ -1747,7 +1747,17 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-22T10:00:35Z",
-  "views": 1145,
+  "views": 1174,
   "sec": 83
+ },
+ {
+  "id": "qSOEJTszjyM",
+  "cat": "debate",
+  "title": "รัฐมนตรีชี้แจง",
+  "full": false,
+  "short": true,
+  "published": "2026-12-23T07:00:23Z",
+  "views": 244,
+  "sec": 119
  }
 ];
