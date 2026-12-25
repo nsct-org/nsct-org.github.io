@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 210,
+  "views": 211,
   "sec": 64
  },
  {
@@ -387,7 +387,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-23T07:00:14Z",
-  "views": 725,
+  "views": 726,
   "sec": 112
  },
  {
@@ -817,7 +817,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-01T09:30:22Z",
-  "views": 158,
+  "views": 159,
   "sec": 134
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 314,
+  "views": 316,
   "sec": 816
  },
  {
@@ -927,7 +927,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-08T10:00:37Z",
-  "views": 1039,
+  "views": 1040,
   "sec": 92
  },
  {
@@ -1177,7 +1177,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-25T07:00:08Z",
-  "views": 164,
+  "views": 165,
   "sec": 85
  },
  {
@@ -1397,7 +1397,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-08T07:00:05Z",
-  "views": 590,
+  "views": 593,
   "sec": 75
  },
  {
@@ -1407,7 +1407,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-09T07:00:17Z",
-  "views": 944,
+  "views": 945,
   "sec": 887
  },
  {
@@ -1627,7 +1627,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T07:00:14Z",
-  "views": 1048,
+  "views": 1049,
   "sec": 112
  },
  {
@@ -1637,7 +1637,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T10:00:32Z",
-  "views": 1295,
+  "views": 1296,
   "sec": 73
  },
  {
@@ -1717,7 +1717,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-21T07:00:17Z",
-  "views": 1267,
+  "views": 1268,
   "sec": 78
  },
  {
@@ -1757,7 +1757,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-23T07:00:23Z",
-  "views": 640,
+  "views": 642,
   "sec": 119
  }
 ];
