@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&family=Kanit:wght@200;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=e41bba05">
-<script src="site.js?v=5dfb43af" defer></script>
+<link rel="stylesheet" href="style.css?v=879f0ddd">
+<script src="site.js?v=dc0363a1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -32,6 +32,7 @@
     <nav class="nav" id="nav" aria-label="เมนูหลัก">
       <a href="./" aria-current="page">หน้าแรก</a>
       <a href="news">ข่าว</a>
+      <a href="calendar">ปฏิทิน</a>
       <a href="parties">พรรคการเมือง</a>
       <a href="about">เกี่ยวกับเรา</a>
       <a href="content">คอนเทนต์</a>
@@ -53,7 +54,7 @@
         <span class="line"><span class="hot">นักเรียน นิสิต</span></span>
         <span class="line"><span class="hot">นักศึกษา</span></span>
       </h1>
-      <p class="lede fade">เราเล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยในภาษาของคนรุ่นใหม่ ผ่านคลิปสั้น คลิปเต็ม และเพลง เพื่อให้เรื่องที่เกิดขึ้นจริงไม่ถูกลืม</p>
+      <p class="lede fade">เราเล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยโดยคนรุ่นใหม่ ผ่านคลิปสั้น คลิปเต็ม และเพลง เพื่อให้เรื่องที่เกิดขึ้นจริงไม่ถูกลืม</p>
       <div class="btns fade">
         <a class="btn" href="about">รู้จัก ศนท. <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn ghost" href="content">ดูคอนเทนต์</a>
@@ -70,7 +71,7 @@
   <div class="ticker-label"><i aria-hidden="true"></i>อัปเดตล่าสุด</div>
   <div class="ticker-view">
     <ul class="ticker-track">
-      <li><time>25 ธ.ค.</time><a href="news">ข่าวประจำวัน: ศาล รธน. ไม่รับคำร้อง ปม 138 สว.</a></li>
+      <li><time>26 ธ.ค.</time><a href="news">ข่าวประจำวัน: 28 ธ.ค. ศาลฎีกาชี้ ฮั้ว สว.</a></li>
       <li><time>23 ธ.ค.</time><a href="https://www.youtube.com/watch?v=qSOEJTszjyM" target="_blank" rel="noopener">รัฐมนตรีชี้แจง</a></li>
       <li><time>22 ธ.ค.</time><a href="https://www.youtube.com/watch?v=h9rLcV1rROM" target="_blank" rel="noopener">ภูมิใจไทยตอบโต้</a></li>
       <li><time>22 ธ.ค.</time><a href="https://www.youtube.com/watch?v=YLV8DfYFg_8" target="_blank" rel="noopener">ฝ่ายค้านอภิปราย</a></li>
@@ -82,6 +83,8 @@
   </div>
   <button class="ticker-toggle" type="button" aria-pressed="false" aria-label="หยุดแถบข่าว"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect class="i-pause" x="6" y="5" width="4" height="14" rx="1"/><rect class="i-pause" x="14" y="5" width="4" height="14" rx="1"/><path class="i-play" d="M8 5.5v13l11-6.5z"/></svg></button>
 </section>
+
+<div class="latest" id="latest" hidden></div>
 
 <section class="section">
   <div class="wrap">
@@ -178,6 +181,8 @@
     </div>
   </div>
 </section>
+
+<script src="videos.js"></script>
 </main>
 
 <footer class="site-footer">
@@ -185,12 +190,13 @@
     <div class="foot-grid">
       <div>
         <a class="brand" href="./"><span class="badge-sm"><img src="assets/emblem-badge.jpg" alt="" width="44" height="44"></span><div><b>ศนท.</b><span>NSCT</span></div></a>
-        <p class="muted" style="margin-top:14px;max-width:38ch">ศูนย์กลางสหภาพนักเรียนนิสิตนักศึกษาแห่งประเทศไทย<br><span lang="en">National Student Coalition of Thailand</span><br>เล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยในภาษาของคนรุ่นใหม่</p>
+        <p class="muted" style="margin-top:14px;max-width:38ch">ศูนย์กลางสหภาพนักเรียนนิสิตนักศึกษาแห่งประเทศไทย<br><span lang="en">National Student Coalition of Thailand</span><br>เล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยโดยคนรุ่นใหม่</p>
       </div>
       <div>
         <h4>เมนู</h4>
         <ul>
           <li><a href="news">ข่าวประจำวัน</a></li>
+          <li><a href="calendar">ปฏิทิน NSCT</a></li>
           <li><a href="parties">พรรคการเมือง</a></li>
           <li><a href="about">เกี่ยวกับเรา</a></li>
           <li><a href="content">คอนเทนต์</a></li>

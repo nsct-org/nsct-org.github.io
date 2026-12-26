@@ -887,7 +887,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-06T10:00:39Z",
-  "views": 168,
+  "views": 169,
   "sec": 77
  },
  {
@@ -1487,7 +1487,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-12T09:00:17Z",
-  "views": 1357,
+  "views": 1358,
   "sec": 94
  },
  {

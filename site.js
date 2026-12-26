@@ -103,20 +103,31 @@
     catch { toast(b.dataset.copy); }
   }));
 
-  // Contact form: compose an email in the visitor's mail app
+  // Contact form: compose an email in Gmail or the visitor's mail app, or copy it (many phones and PCs have no mail app set up)
   const form = document.querySelector("#contact-form");
   if (form) form.addEventListener("submit", e => {
     e.preventDefault();
     const f = new FormData(form);
     const subject = `[${f.get("topic")}] จาก ${f.get("name")}`;
     const body = `${f.get("message")}\n\n— ${f.get("name")}${f.get("reply") ? " (" + f.get("reply") + ")" : ""}`;
-    location.href = `mailto:nsct.org@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    toast("กำลังเปิดแอปอีเมลของคุณ");
+    const via = e.submitter?.value || "gmail";
+    const q = `subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (via === "copy") {
+      navigator.clipboard.writeText(`ถึง: nsct.org@gmail.com\nเรื่อง: ${subject}\n\n${body}`)
+        .then(() => toast("คัดลอกข้อความแล้ว"), () => toast("คัดลอกไม่ได้ ลองปุ่มอื่น"));
+    } else if (via === "app") {
+      location.href = `mailto:nsct.org@gmail.com?${q}`;
+      toast("กำลังเปิดแอปอีเมลของคุณ");
+    } else {
+      window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=nsct.org@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
+      toast("กำลังเปิด Gmail");
+    }
   });
 
-  // Content page: Netflix-style rows built from videos.js
+  // Content page rows and the home page's newest clips, both built from videos.js
   const rowsEl = document.querySelector("#rows");
-  if (rowsEl && window.NSCT_VIDEOS) {
+  const latestEl = document.querySelector("#latest");
+  if ((rowsEl || latestEl) && window.NSCT_VIDEOS) {
     const all = window.NSCT_VIDEOS;
     const latestDay = all.reduce((m, v) => v.published > m ? v.published : m, "").slice(0, 10);
     const top = all.filter(v => v.short && v.cat !== "poll").sort((a, b) => b.views - a.views).slice(0, 10);
@@ -164,7 +175,7 @@
       if (b) { const s = document.createElement("span"); s.className = "badge " + b[1]; s.textContent = b[0]; a.querySelector(".poster").append(s); }
       return a;
     };
-    const row = (title, items, opts = {}) => {
+    const rail = (into, title, items, opts = {}) => {
       if (!items.length) return;
       const sec = document.createElement("section");
       sec.className = "row reveal";
@@ -172,13 +183,52 @@
       sec.querySelector("h2").textContent = title;
       if (opts.note) sec.querySelector(".warn").textContent = opts.note;
       if (opts.more) sec.querySelector(".more").href = opts.more;
-      const rail = sec.querySelector(".rail");
-      items.forEach((v, i) => rail.append(card(v, { rank: opts.ranked ? i + 1 : 0, wide: opts.wide || !v.short })));
-      const step = () => rail.clientWidth * .85;
-      sec.querySelector(".prev").addEventListener("click", () => rail.scrollBy({ left: -step(), behavior: reduce ? "auto" : "smooth" }));
-      sec.querySelector(".next").addEventListener("click", () => rail.scrollBy({ left: step(), behavior: reduce ? "auto" : "smooth" }));
-      rowsEl.append(sec);
+      const track = sec.querySelector(".rail");
+      items.forEach((v, i) => track.append(card(v, { rank: opts.ranked ? i + 1 : 0, wide: opts.wide || !v.short })));
+      const step = () => track.clientWidth * .85;
+      sec.querySelector(".prev").addEventListener("click", () => track.scrollBy({ left: -step(), behavior: reduce ? "auto" : "smooth" }));
+      sec.querySelector(".next").addEventListener("click", () => track.scrollBy({ left: step(), behavior: reduce ? "auto" : "smooth" }));
+      if (opts.group) sec.dataset.group = opts.group;
+      into.append(sec);
+      return sec;
     };
+
+    if (latestEl) {
+      // the home page's rows: newest, most watched, newest full films
+      const seen = new Set();
+      const newest = all.filter(v => v.cat !== "poll").sort((a, b) => b.published.localeCompare(a.published));
+      const homeRows = [
+        ["คลิปล่าสุด", newest.filter(v => !seen.has(v.title) && seen.add(v.title)).slice(0, 20), {}],
+        ["Shorts ยอดนิยม", top, { ranked: true }],
+        ["คลิปเต็ม", newest.filter(v => v.full).slice(0, 12), { wide: true }],
+      ];
+      for (const [title, items, opts] of homeRows) {
+        if (!items.length) continue;
+        const sec = rail(latestEl, title, items, { ...opts, more: "content" });
+        sec.querySelector(".more").removeAttribute("target");
+        sec.classList.add("in"); // made after the reveal observer was set up
+        latestEl.hidden = false;
+      }
+    }
+
+    if (rowsEl) {
+    // filter groups for the chips above the rows
+    const GROUPS = {
+      news: ["debate", "blocked", "ice", "noconf", "genz", "poll"],
+      history: ["oct14", "oct14r", "oct6", "rally", "pm", "constitution", "coup", "rebel", "law112"],
+      party: ["parties", "ppdeep", "ptdeep", "bjtdeep", "dissolved"],
+      music: ["music"],
+    };
+    const groupOf = cat => Object.keys(GROUPS).find(g => GROUPS[g].includes(cat)) || "about";
+    // series names, so a search finds a clip by its series even when the title doesn't say it
+    const SERIES_NAME = {
+      debate: "อภิปรายไม่ไว้วางใจ", noconf: "อภิปรายไม่ไว้วางใจ", blocked: "คลิปที่ถูกรัฐสั่งปิด", ice: "คดีไอซ์ รักชนก",
+      genz: "ม็อบเจน Z", poll: "โพล โหวต", oct14: "14 ตุลา 2516", oct14r: "14 ตุลา 2516", oct6: "6 ตุลา 2519",
+      rally: "การชุมนุมใหญ่", pm: "นายกรัฐมนตรี", constitution: "รัฐธรรมนูญ", coup: "รัฐประหาร", rebel: "กบฏ",
+      law112: "มาตรา 112", parties: "พรรคการเมือง", ppdeep: "พรรคประชาชน", ptdeep: "พรรคเพื่อไทย",
+      bjtdeep: "พรรคภูมิใจไทย", dissolved: "พรรคการเมืองที่ถูกยุบ", music: "เพลง NSCT Music",
+    };
+    const row = (title, items, opts) => rail(rowsEl, title, items, opts);
 
     rowsEl.replaceChildren();
     row("Top 10 Shorts ของ ศนท. วันนี้", top, { ranked: true });
@@ -208,6 +258,47 @@
     row("NSCT Music", all.filter(v => v.cat === "music").sort((a, b) => a.short - b.short), { wide: true, more: pl("PLZ_5bGJRwCBQ") });
     row("รู้จัก ศนท.", byPart(all.filter(v => (v.cat === "journey" || v.cat === "intro") && !v.full)), { more: pl("PLUQLa3VCWaps") });
     rowsEl.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+
+    // Search box + category chips: while either is in use, a grid of matches replaces the rows
+    const finder = document.querySelector("#finder");
+    if (finder) {
+      const input = finder.querySelector("input"), chips = [...finder.querySelectorAll("[data-group]")];
+      const count = finder.querySelector(".finder-count"), results = document.querySelector("#results");
+      const norm = s => s.toLowerCase().replace(/\s+/g, "");
+      const newestFirst = all.slice().sort((a, b) => b.published.localeCompare(a.published));
+      let group = "all";
+      const render = () => {
+        const words = input.value.trim().split(/\s+/).map(norm).filter(Boolean);
+        const active = group !== "all" || words.length > 0;
+        rowsEl.hidden = active; results.hidden = !active;
+        results.replaceChildren(); count.textContent = "";
+        if (!active) return;
+        const found = newestFirst.filter(v => {
+          if (group !== "all" && groupOf(v.cat) !== group) return false;
+          const hay = norm(`${v.title} ${SERIES_NAME[v.cat] || ""}`);
+          return words.every(w => hay.includes(w));
+        });
+        count.textContent = found.length ? `พบ ${found.length} คลิป` : "ไม่พบคลิป ลองใช้คำอื่น หรือเลือกหมวด “ทั้งหมด”";
+        for (const [title, list, wide] of [["คลิปเต็ม", found.filter(v => !v.short), true], ["Shorts", found.filter(v => v.short), false]]) {
+          if (!list.length) continue;
+          const sec = document.createElement("section");
+          sec.innerHTML = '<h2></h2><div class="result-grid"></div>';
+          sec.querySelector("h2").textContent = title;
+          sec.classList.toggle("is-wide", wide);
+          sec.querySelector(".result-grid").append(...list.map(v => card(v, { wide })));
+          results.append(sec);
+        }
+      };
+      input.addEventListener("input", render);
+      chips.forEach(b => b.addEventListener("click", () => {
+        group = b.dataset.group;
+        chips.forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+        render();
+      }));
+      finder.hidden = false;
+      if (input.value) render(); // the browser may restore the text on "back"
+    }
+    }
   }
 
   const y = document.querySelector("[data-year]");

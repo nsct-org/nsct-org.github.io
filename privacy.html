@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&family=Kanit:wght@200;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=e41bba05">
-<script src="site.js?v=5dfb43af" defer></script>
+<link rel="stylesheet" href="style.css?v=879f0ddd">
+<script src="site.js?v=dc0363a1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -32,6 +32,7 @@
     <nav class="nav" id="nav" aria-label="เมนูหลัก">
       <a href="./">หน้าแรก</a>
       <a href="news">ข่าว</a>
+      <a href="calendar">ปฏิทิน</a>
       <a href="parties">พรรคการเมือง</a>
       <a href="about">เกี่ยวกับเรา</a>
       <a href="content">คอนเทนต์</a>
@@ -46,7 +47,7 @@
   <div class="wrap">
     <span class="eyebrow fade">นโยบาย</span>
     <h1>นโยบายความเป็นส่วนตัว</h1>
-    <p class="lede fade">เว็บไซต์และช่อง YouTube ของ ศนท. · มีผลตั้งแต่ 1 พฤศจิกายน 2569</p>
+    <p class="lede fade">เว็บไซต์และช่อง YouTube ของ ศนท. · มีผลตั้งแต่ 25 ธันวาคม 2569</p>
   </div>
 </section>
 
@@ -61,6 +62,8 @@
       <li><strong>ไม่ใช้คุกกี้ และไม่มีระบบติดตามหรือนับสถิติผู้เข้าชม</strong> เราไม่รู้ว่าใครเข้าเว็บไซต์</li>
       <li>เว็บไซต์ฝากไว้กับ GitHub Pages ของบริษัท GitHub ซึ่งอาจบันทึกข้อมูลทางเทคนิค เช่น ที่อยู่ IP เพื่อความปลอดภัยของระบบ ตาม<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ GitHub</a> เราไม่ได้รับข้อมูลนี้</li>
       <li>ฟอนต์โหลดจาก Google Fonts และภาพปกคลิปโหลดจาก YouTube เบราว์เซอร์ของคุณจึงติดต่อกับเซิร์ฟเวอร์ของ Google เพื่อดึงไฟล์เหล่านี้ ตาม<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a></li>
+      <li>หน้าข่าวแสดงภาพจากเว็บไซต์สำนักข่าวต่างๆ โดยตรง เบราว์เซอร์ของคุณจึงติดต่อกับเซิร์ฟเวอร์ของสำนักข่าวเหล่านั้น ซึ่งอาจบันทึกข้อมูลทางเทคนิค เช่น ที่อยู่ IP ตามนโยบายของแต่ละแห่ง</li>
+      <li>หน้าปฏิทินดึงรายการนัดหมายล่าสุดจากแอพของเราที่ทำงานบนบริการ Cloudflare และจำไว้ในเบราว์เซอร์ของคุณ (local storage) ว่าคุณเลือกดูปฏิทินแบบไหน ค่านี้อยู่ในเครื่องของคุณ ไม่ถูกส่งมาที่เรา</li>
       <li>ลิงก์ไปเว็บไซต์อื่น เช่น YouTube จะอยู่ภายใต้นโยบายของเว็บไซต์นั้น</li>
     </ul>
 
@@ -76,7 +79,7 @@
     <ul>
       <li>ถ้าคุณส่งอีเมลมาที่ nsct.org@gmail.com เราจะได้รับชื่อ อีเมล และข้อความที่คุณเขียน</li>
       <li>เราใช้ข้อมูลนี้เพื่อตอบกลับและประสานงานในเรื่องที่คุณติดต่อมาเท่านั้น ไม่นำไปเผยแพร่ ไม่ขาย และไม่ส่งต่อให้ผู้อื่นโดยไม่ได้รับอนุญาต</li>
-      <li>แบบฟอร์มในหน้าติดต่อเราไม่ได้ส่งข้อมูลมาที่เราโดยตรง แต่จะเปิดแอปอีเมลในเครื่องของคุณ ข้อความจะถูกส่งก็ต่อเมื่อคุณกดส่งเอง</li>
+      <li>แบบฟอร์มในหน้าติดต่อเราไม่ได้ส่งข้อมูลมาที่เราโดยตรง แต่จะเปิด Gmail (ของ Google) หรือแอปอีเมลในเครื่องของคุณพร้อมข้อความที่กรอก หรือคัดลอกข้อความให้ ตามปุ่มที่คุณเลือก ข้อความจะถูกส่งก็ต่อเมื่อคุณกดส่งเอง</li>
     </ul>
 
     <h2>เด็กและเยาวชน</h2>
@@ -109,12 +112,13 @@
     <div class="foot-grid">
       <div>
         <a class="brand" href="./"><span class="badge-sm"><img src="assets/emblem-badge.jpg" alt="" width="44" height="44"></span><div><b>ศนท.</b><span>NSCT</span></div></a>
-        <p class="muted" style="margin-top:14px;max-width:38ch">ศูนย์กลางสหภาพนักเรียนนิสิตนักศึกษาแห่งประเทศไทย<br><span lang="en">National Student Coalition of Thailand</span><br>เล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยในภาษาของคนรุ่นใหม่</p>
+        <p class="muted" style="margin-top:14px;max-width:38ch">ศูนย์กลางสหภาพนักเรียนนิสิตนักศึกษาแห่งประเทศไทย<br><span lang="en">National Student Coalition of Thailand</span><br>เล่าประวัติศาสตร์การเมืองและประชาธิปไตยไทยโดยคนรุ่นใหม่</p>
       </div>
       <div>
         <h4>เมนู</h4>
         <ul>
           <li><a href="news">ข่าวประจำวัน</a></li>
+          <li><a href="calendar">ปฏิทิน NSCT</a></li>
           <li><a href="parties">พรรคการเมือง</a></li>
           <li><a href="about">เกี่ยวกับเรา</a></li>
           <li><a href="content">คอนเทนต์</a></li>
