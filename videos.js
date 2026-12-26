@@ -487,7 +487,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-10-25T10:11:05Z",
-  "views": 109,
+  "views": 110,
   "sec": 196
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 316,
+  "views": 317,
   "sec": 816
  },
  {
@@ -1627,7 +1627,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-18T07:00:14Z",
-  "views": 1049,
+  "views": 1050,
   "sec": 112
  },
  {
@@ -1747,7 +1747,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-22T10:00:35Z",
-  "views": 1197,
+  "views": 1196,
   "sec": 83
  },
  {
