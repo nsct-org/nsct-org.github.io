@@ -307,7 +307,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-10-20T13:15:39Z",
-  "views": 1222,
+  "views": 1223,
   "sec": 93
  },
  {
@@ -857,7 +857,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-11-05T07:00:33Z",
-  "views": 322,
+  "views": 325,
   "sec": 816
  },
  {
@@ -1077,7 +1077,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-17T10:00:40Z",
-  "views": 582,
+  "views": 583,
   "sec": 134
  },
  {
@@ -1227,7 +1227,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-11-27T10:00:04Z",
-  "views": 136,
+  "views": 137,
   "sec": 84
  },
  {
@@ -1357,7 +1357,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-06T06:00:17Z",
-  "views": 8,
+  "views": 9,
   "sec": 93
  },
  {
@@ -1517,7 +1517,7 @@ window.NSCT_VIDEOS = [
   "full": true,
   "short": false,
   "published": "2026-12-13T07:00:38Z",
-  "views": 148,
+  "views": 149,
   "sec": 743
  },
  {
@@ -1597,7 +1597,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-16T10:00:01Z",
-  "views": 1369,
+  "views": 1370,
   "sec": 118
  },
  {
@@ -1607,7 +1607,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-17T07:00:31Z",
-  "views": 1302,
+  "views": 1303,
   "sec": 40
  },
  {
@@ -1647,7 +1647,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-19T06:00:09Z",
-  "views": 1114,
+  "views": 1116,
   "sec": 116
  },
  {
@@ -1757,7 +1757,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-23T07:00:23Z",
-  "views": 642,
+  "views": 643,
   "sec": 119
  }
 ];
