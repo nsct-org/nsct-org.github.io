@@ -1387,7 +1387,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": true,
   "published": "2026-12-07T10:00:32Z",
-  "views": 1339,
+  "views": 1340,
   "sec": 171
  },
  {
