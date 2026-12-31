@@ -27,7 +27,7 @@ window.NSCT_VIDEOS = [
   "full": false,
   "short": false,
   "published": "2026-10-14T18:00:29Z",
-  "views": 220,
+  "views": 221,
   "sec": 64
  },
  {
@@ -1759,5 +1759,15 @@ window.NSCT_VIDEOS = [
   "published": "2026-12-23T07:00:23Z",
   "views": 643,
   "sec": 119
+ },
+ {
+  "id": "0mteezN858w",
+  "cat": "music",
+  "title": "สวัสดีปีประชาชน [Official MV]",
+  "full": false,
+  "short": false,
+  "published": "2026-12-31T07:00:17Z",
+  "views": 33,
+  "sec": 273
  }
 ];
